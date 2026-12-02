@@ -49,6 +49,10 @@
 		<lastmod>2026-08-22T13:13:42+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/astro-bot</loc>
+		<lastmod>2026-11-30T09:55:30+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/audio-encoding</loc>
 		<lastmod>2026-08-16T18:36:30+00:00</lastmod>
 	</url>
@@ -74,7 +78,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/backend-development</loc>
-		<lastmod>2026-09-09T08:34:15+00:00</lastmod>
+		<lastmod>2026-11-12T09:24:23+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/backup</loc>
@@ -82,7 +86,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/bash</loc>
-		<lastmod>2026-08-13T14:33:54+00:00</lastmod>
+		<lastmod>2026-10-27T07:42:51+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/batch-script</loc>
@@ -150,7 +154,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/core-web-vitals</loc>
-		<lastmod>2026-08-23T17:38:56+00:00</lastmod>
+		<lastmod>2026-11-14T17:49:29+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/cpu</loc>
@@ -165,6 +169,10 @@
 		<lastmod>2026-08-29T06:42:16+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/database-migration</loc>
+		<lastmod>2026-11-12T09:24:23+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/debug</loc>
 		<lastmod>2026-08-30T14:57:25+00:00</lastmod>
 	</url>
@@ -174,11 +182,15 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/devops</loc>
-		<lastmod>2026-09-08T19:57:58+00:00</lastmod>
+		<lastmod>2026-10-27T07:42:51+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/dhcp</loc>
 		<lastmod>2026-09-15T17:35:37+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/dimmer</loc>
+		<lastmod>2026-11-20T17:51:47+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/directory-listing</loc>
@@ -206,15 +218,19 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/dns</loc>
-		<lastmod>2026-07-17T11:35:16+00:00</lastmod>
+		<lastmod>2026-11-29T17:37:29+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/driver</loc>
-		<lastmod>2026-07-17T11:28:17+00:00</lastmod>
+		<lastmod>2026-11-29T20:26:12+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/duplicate-manager</loc>
 		<lastmod>2026-08-29T06:42:16+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/elementor</loc>
+		<lastmod>2026-11-29T17:39:51+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/emulator</loc>
@@ -298,7 +314,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/google-search-console</loc>
-		<lastmod>2026-10-03T18:19:04+00:00</lastmod>
+		<lastmod>2026-11-01T17:57:33+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/google-workspace</loc>
@@ -345,8 +361,20 @@
 		<lastmod>2026-09-01T17:56:45+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/keyword-clustering</loc>
+		<lastmod>2026-11-01T17:57:33+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/keyword-mapping</loc>
+		<lastmod>2026-11-03T19:42:47+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/linux</loc>
-		<lastmod>2026-09-11T20:19:21+00:00</lastmod>
+		<lastmod>2026-11-26T10:12:14+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/litespeed-cache</loc>
+		<lastmod>2026-11-14T17:49:29+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/lrc</loc>
@@ -363,6 +391,34 @@
 	<url>
 		<loc>https://djh.ir/tag/metadata</loc>
 		<lastmod>2026-08-16T18:36:03+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/microsoft-365</loc>
+		<lastmod>2026-10-29T12:18:59+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/microsoft-designer</loc>
+		<lastmod>2026-10-29T12:18:59+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/microsoft-forms</loc>
+		<lastmod>2026-10-29T12:18:59+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/microsoft-onedrive</loc>
+		<lastmod>2026-10-29T12:18:59+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/microsoft-onenote</loc>
+		<lastmod>2026-10-29T12:18:59+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/microsoft-outlook</loc>
+		<lastmod>2026-10-29T12:18:59+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/microsoft-teams</loc>
+		<lastmod>2026-10-29T12:18:59+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/mp3</loc>
@@ -382,7 +438,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/network</loc>
-		<lastmod>2026-07-17T11:26:55+00:00</lastmod>
+		<lastmod>2026-10-27T07:42:51+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/nintendo</loc>
@@ -409,12 +465,20 @@
 		<lastmod>2026-08-24T12:47:09+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/packet-loss</loc>
+		<lastmod>2026-11-17T18:49:14+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/pc-gaming</loc>
 		<lastmod>2026-09-04T10:40:29+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/php</loc>
-		<lastmod>2026-10-21T06:28:28+00:00</lastmod>
+		<lastmod>2026-11-14T17:49:29+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/pinginfoview</loc>
+		<lastmod>2026-11-17T18:49:14+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/playstation</loc>
@@ -427,6 +491,10 @@
 	<url>
 		<loc>https://djh.ir/tag/poco-x3</loc>
 		<lastmod>2026-08-21T14:14:49+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/postgresql</loc>
+		<lastmod>2026-11-12T09:24:23+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/powershell</loc>
@@ -457,6 +525,10 @@
 		<lastmod>2026-08-31T16:17:49+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/redis</loc>
+		<lastmod>2026-11-14T17:49:29+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/remote-desktop</loc>
 		<lastmod>2026-09-29T19:42:28+00:00</lastmod>
 	</url>
@@ -481,12 +553,16 @@
 		<lastmod>2026-09-17T17:40:20+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/search-intent</loc>
+		<lastmod>2026-11-03T19:42:47+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/seo</loc>
 		<lastmod>2026-10-11T05:14:03+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/seo-audit</loc>
-		<lastmod>2026-09-17T17:40:20+00:00</lastmod>
+		<lastmod>2026-11-08T17:37:30+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/seo-images</loc>
@@ -498,7 +574,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/shell</loc>
-		<lastmod>2026-08-13T14:33:54+00:00</lastmod>
+		<lastmod>2026-10-27T07:42:51+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/sleep</loc>
@@ -510,7 +586,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/sql</loc>
-		<lastmod>2026-09-09T08:34:15+00:00</lastmod>
+		<lastmod>2026-11-12T09:24:23+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/srt</loc>
@@ -518,7 +594,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/ssh</loc>
-		<lastmod>2026-10-08T16:55:07+00:00</lastmod>
+		<lastmod>2026-11-26T10:12:14+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/ssh-key</loc>
@@ -570,7 +646,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/ubuntu</loc>
-		<lastmod>2026-09-11T20:19:21+00:00</lastmod>
+		<lastmod>2026-11-26T10:12:14+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/unattended-access</loc>
@@ -626,7 +702,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/windows</loc>
-		<lastmod>2026-10-02T12:41:03+00:00</lastmod>
+		<lastmod>2026-11-10T17:33:46+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/windows-11</loc>
@@ -658,7 +734,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/wordpress</loc>
-		<lastmod>2026-10-14T20:23:32+00:00</lastmod>
+		<lastmod>2026-11-29T17:39:51+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/wordpress-seo</loc>
@@ -678,7 +754,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%a2%d9%85%d9%88%d8%b2%d8%b4</loc>
-		<lastmod>2026-10-11T05:14:03+00:00</lastmod>
+		<lastmod>2026-11-26T10:12:14+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-css</loc>
@@ -690,7 +766,11 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3</loc>
-		<lastmod>2026-09-08T18:54:19+00:00</lastmod>
+		<lastmod>2026-11-29T17:39:51+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1%d9%87%d8%a7%db%8c-nirsoft</loc>
+		<lastmod>2026-11-17T18:49:14+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1%d9%87%d8%a7%db%8c-%d8%b3%d8%a6%d9%88</loc>
@@ -701,12 +781,20 @@
 		<lastmod>2026-10-03T18:19:04+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1%d9%87%d8%a7%db%8c-%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c</loc>
+		<lastmod>2026-10-27T05:55:26+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%b3%db%8c%d9%88%d9%86</loc>
 		<lastmod>2026-09-21T18:22:49+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%b3%db%8c%d9%88%d9%86-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2</loc>
 		<lastmod>2026-10-15T14:04:13+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d8%a7%d8%b1%d8%aa%d8%a8%d8%a7%d8%b7-%d8%a8%d8%a7-%d9%85%d8%b4%d8%aa%d8%b1%db%8c</loc>
+		<lastmod>2026-11-22T17:49:07+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%a7%d8%b3%da%a9%d8%b1%db%8c%d9%be%d8%aa-php</loc>
@@ -741,6 +829,10 @@
 		<lastmod>2026-09-27T19:33:50+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%b9%d8%a7%d9%85%d9%84</loc>
+		<lastmod>2026-11-10T17:33:46+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%b4%d8%a8%da%a9%d9%87</loc>
 		<lastmod>2026-10-08T16:55:07+00:00</lastmod>
 	</url>
@@ -753,8 +845,16 @@
 		<lastmod>2026-09-21T18:22:49+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d8%a7%db%8c%d9%86%d8%aa%d8%b1%d9%86%d8%aa</loc>
+		<lastmod>2026-11-29T17:37:29+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d8%a8%d8%a7%d8%b2%db%8c-%d8%a7%d9%86%d8%af%d8%b1%d9%88%db%8c%d8%af</loc>
 		<lastmod>2026-07-27T08:42:31+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d8%a8%d8%a7%d8%b2%db%8c-%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%db%8c</loc>
+		<lastmod>2026-11-30T09:55:30+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%a8%d8%a7%d8%b2%db%8c-%d9%88%db%8c%d8%af%db%8c%d9%88%db%8c%db%8c</loc>
@@ -766,11 +866,15 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87-%d9%86%d9%88%db%8c%d8%b3%db%8c</loc>
-		<lastmod>2026-09-09T06:56:17+00:00</lastmod>
+		<lastmod>2026-11-22T17:49:07+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87%d9%86%d9%88%db%8c%d8%b3%db%8c-%d8%a8%d8%a7-%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c</loc>
-		<lastmod>2026-10-21T06:28:28+00:00</lastmod>
+		<lastmod>2026-10-22T15:33:37+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d8%a8%da%a9-%d8%a2%d9%be</loc>
+		<lastmod>2026-11-06T15:54:29+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%a8%da%a9%d8%a7%d9%be-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3</loc>
@@ -798,7 +902,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d9%be%d8%b1%d8%a7%d9%85%d9%be%d8%aa-%d9%86%d9%88%db%8c%d8%b3%db%8c</loc>
-		<lastmod>2026-10-18T19:35:45+00:00</lastmod>
+		<lastmod>2026-10-27T05:55:26+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d9%be%d8%b1%d9%88%da%98%d9%87</loc>
@@ -809,12 +913,32 @@
 		<lastmod>2026-10-12T17:02:30+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-%db%b5</loc>
+		<lastmod>2026-11-30T09:55:30+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d9%be%db%8c%d9%86%da%af</loc>
+		<lastmod>2026-11-29T17:37:29+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d8%aa%d8%ad%d9%82%db%8c%d9%82-%da%a9%d9%84%d9%85%d8%a7%d8%aa-%da%a9%d9%84%db%8c%d8%af%db%8c</loc>
-		<lastmod>2026-09-18T20:15:42+00:00</lastmod>
+		<lastmod>2026-11-08T17:37:30+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d8%aa%d8%ad%d9%84%db%8c%d9%84-serp</loc>
+		<lastmod>2026-11-03T19:42:47+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d8%b1%d9%82%d8%a8%d8%a7</loc>
+		<lastmod>2026-11-03T19:42:47+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%b2%db%8c%d8%b1%d9%86%d9%88%db%8c%d8%b3</loc>
 		<lastmod>2026-08-31T19:38:28+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d8%aa%d8%b3%d8%aa-%d9%be%db%8c%d9%86%da%af</loc>
+		<lastmod>2026-11-17T18:49:14+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%aa%d8%b3%d8%aa-%d8%b3%d8%b1%d8%b9%d8%aa-%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af</loc>
@@ -825,8 +949,16 @@
 		<lastmod>2026-08-28T15:10:14+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d8%aa%d9%86%d8%b8%db%8c%d9%85-%d9%86%d9%88%d8%b1-%d9%85%d8%a7%d9%86%db%8c%d8%aa%d9%88%d8%b1</loc>
+		<lastmod>2026-11-20T17:51:47+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%a7%d8%ae%d8%aa%d8%b5%d8%a7%d8%b5%db%8c-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3</loc>
 		<lastmod>2026-09-08T18:54:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d9%86%d8%b1%d9%85-%d8%a7%d9%81%d8%b2%d8%a7%d8%b1</loc>
+		<lastmod>2026-11-22T17:49:07+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d9%86%d8%b1%d9%85%d8%a7%d9%81%d8%b2%d8%a7%d8%b1</loc>
@@ -841,6 +973,10 @@
 		<lastmod>2026-08-30T14:57:25+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d8%aa%d9%88%d9%84%db%8c%d8%af-%d9%85%d8%ad%d8%aa%d9%88%d8%a7-%d8%a8%d8%a7-%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c</loc>
+		<lastmod>2026-10-27T05:55:26+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d8%ab%d8%a8%d8%aa-%d9%85%d9%88%d8%b3%db%8c%d9%82%db%8c</loc>
 		<lastmod>2026-08-28T18:25:45+00:00</lastmod>
 	</url>
@@ -853,12 +989,20 @@
 		<lastmod>2026-09-09T08:07:29+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d8%af%d8%a7%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%a7%d8%b2%db%8c</loc>
+		<lastmod>2026-11-30T09:55:30+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af</loc>
+		<lastmod>2026-11-06T15:54:29+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d8%af%d8%b3%d8%aa%d8%b1%d8%b3%db%8c-%d8%a7%d8%b2-%d8%b1%d8%a7%d9%87-%d8%af%d9%88%d8%b1</loc>
 		<lastmod>2026-09-29T19:42:28+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%af%d9%88%d8%b1%d9%87-%d8%b1%d8%a7%db%8c%da%af%d8%a7%d9%86</loc>
-		<lastmod>2026-10-21T06:28:28+00:00</lastmod>
+		<lastmod>2026-11-29T17:39:51+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%af%db%8c%d8%a8%d8%a7%da%af-%d9%86%d8%b1%d9%85%d8%a7%d9%81%d8%b2%d8%a7%d8%b1</loc>
@@ -881,6 +1025,10 @@
 		<lastmod>2026-08-22T13:13:42+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d8%b2%db%8c%d8%b1%d9%86%d9%88%db%8c%d8%b3-%d9%81%d8%a7%d8%b1%d8%b3%db%8c</loc>
+		<lastmod>2026-11-30T09:55:30+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%da%98%d8%a7%d9%86%d8%b1-%d8%a8%d8%a7%d8%b2%db%8c</loc>
 		<lastmod>2026-09-14T20:32:29+00:00</lastmod>
 	</url>
@@ -893,12 +1041,24 @@
 		<lastmod>2026-09-18T20:15:42+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d8%b3%d8%a6%d9%88-%d9%85%d8%ad%d8%aa%d9%88%d8%a7</loc>
+		<lastmod>2026-11-03T19:42:47+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d8%b3%d8%a6%d9%88-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3</loc>
-		<lastmod>2026-09-08T18:54:19+00:00</lastmod>
+		<lastmod>2026-11-08T17:37:30+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%b3%d8%a6%d9%88%da%a9%d8%a7%d8%b1-%d9%be%d8%a7%d8%b1%d9%87%d9%88%d9%82%d8%aa</loc>
 		<lastmod>2026-09-18T19:57:05+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d8%b3%d8%b1%d9%88%d8%b1-%d8%a7%d8%b1%d9%88%d9%be%d8%a7</loc>
+		<lastmod>2026-11-06T15:54:29+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%b9%d8%a7%d9%85%d9%84</loc>
+		<lastmod>2026-11-10T17:33:46+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d9%85%d8%ad%d8%aa%d9%88%d8%a7</loc>
@@ -909,12 +1069,20 @@
 		<lastmod>2026-09-15T17:35:37+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d8%b4%d8%a8%da%a9%d9%87-%da%a9%d8%a7%d9%85%d9%be%db%8c%d9%88%d8%aa%d8%b1</loc>
+		<lastmod>2026-11-29T17:37:29+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d8%b4%d8%a8%db%8c%d9%87-%d8%b3%d8%a7%d8%b2-%d8%a7%d9%86%d8%af%d8%b1%d9%88%db%8c%d8%af</loc>
 		<lastmod>2026-07-27T08:42:31+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d9%be%d8%a7%db%8c%da%af%d8%a7%d9%87-%d8%af%d8%a7%d8%af%d9%87</loc>
+		<lastmod>2026-11-12T09:24:23+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d8%b3%d8%a7%db%8c%d8%aa</loc>
-		<lastmod>2026-09-09T06:56:17+00:00</lastmod>
+		<lastmod>2026-11-29T17:39:51+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d8%b3%d8%a7%db%8c%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b5%d8%a7%d8%b5%db%8c</loc>
@@ -930,7 +1098,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%b9%db%8c%d8%a8%db%8c%d8%a7%d8%a8%db%8c-%d8%b4%d8%a8%da%a9%d9%87</loc>
-		<lastmod>2026-09-14T21:07:19+00:00</lastmod>
+		<lastmod>2026-11-29T17:37:29+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%b9%db%8c%d8%a8%db%8c%d8%a7%d8%a8%db%8c-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2</loc>
@@ -957,24 +1125,64 @@
 		<lastmod>2026-08-24T12:47:09+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%da%a9%d8%a7%d9%87%d8%b4-%d9%86%d9%88%d8%b1-%d8%b5%d9%81%d8%ad%d9%87-%d9%86%d9%85%d8%a7%db%8c%d8%b4</loc>
+		<lastmod>2026-11-20T17:51:47+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%da%a9%d8%b4-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3</loc>
+		<lastmod>2026-11-14T17:49:29+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%da%a9%d9%84%db%8c%d9%be%d8%a8%d9%88%d8%b1%d8%af-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2</loc>
 		<lastmod>2026-10-11T06:09:54+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%da%af%db%8c%d9%85-%d9%be%d9%84%db%8c</loc>
+		<lastmod>2026-11-30T09:55:30+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%da%af%db%8c%d9%85%db%8c%d9%86%da%af</loc>
+		<lastmod>2026-11-10T17:33:46+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d9%84%d8%a7%da%af-%d8%b1%d9%88%d8%b2%d8%a7%d9%86%d9%87</loc>
 		<lastmod>2026-08-28T18:25:45+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d9%84%db%8c%d9%86%da%a9%d8%b3%d8%a7%d8%b2%db%8c-%d8%af%d8%a7%d8%ae%d9%84%db%8c</loc>
+		<lastmod>2026-11-08T17:37:30+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d9%84%db%8c%d9%86%d9%88%da%a9%d8%b3</loc>
-		<lastmod>2026-10-08T16:55:07+00:00</lastmod>
+		<lastmod>2026-11-10T17:33:46+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d9%84%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%b1%d9%88%db%8c-%d8%a7%d9%86%d8%af%d8%b1%d9%88%db%8c%d8%af</loc>
 		<lastmod>2026-09-11T20:19:21+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d9%85%d8%a7%d9%86%db%8c%d8%aa%d9%88%d8%b1-%da%86%d9%86%d8%af%da%af%d8%a7%d9%86%d9%87</loc>
+		<lastmod>2026-11-20T17:51:47+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d9%85%d8%a7%d9%86%db%8c%d8%aa%d9%88%d8%b1%db%8c%d9%86%da%af-%d8%b4%d8%a8%da%a9%d9%87</loc>
+		<lastmod>2026-11-17T18:49:14+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d9%85%d8%ad%d8%aa%d9%88%d8%a7%db%8c-%d9%85%d9%88%d9%84%d8%af</loc>
+		<lastmod>2026-10-27T05:55:26+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%a7%db%8c%d9%85%db%8c%d9%84</loc>
 		<lastmod>2026-09-27T19:33:50+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d9%be%d8%b1%d9%88%da%98%d9%87</loc>
+		<lastmod>2026-11-22T17:49:07+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%aa%d8%ba%db%8c%db%8c%d8%b1%d8%a7%d8%aa</loc>
+		<lastmod>2026-11-22T17:49:07+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%b3%d8%b1%d9%88%d8%b1</loc>
@@ -993,8 +1201,16 @@
 		<lastmod>2026-09-15T17:35:37+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/%d9%86%d8%b1%d9%85-%d8%a7%d9%81%d8%b2%d8%a7%d8%b1-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2</loc>
+		<lastmod>2026-11-20T17:51:47+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d9%86%d9%82%d8%b4%d9%87-%d9%85%d8%ad%d8%aa%d9%88%d8%a7%db%8c%db%8c</loc>
+		<lastmod>2026-11-01T17:57:33+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c-%d9%85%d9%88%d9%84%d8%af</loc>
-		<lastmod>2026-10-18T19:35:45+00:00</lastmod>
+		<lastmod>2026-10-22T15:33:37+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d9%88%d8%a7%db%8c%d8%a8-%da%a9%d8%af%db%8c%d9%86%da%af</loc>

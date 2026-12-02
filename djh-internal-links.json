@@ -2,20 +2,614 @@
     "generator": "DJH Internal Links Feed",
     "version": "2.1.0",
     "site": "https://djh.ir/",
-    "generated_at": "2026-10-21T21:13:49+00:00",
+    "generated_at": "2026-12-02T06:53:53+00:00",
     "stats": {
-        "total": 134,
-        "posts": 94,
+        "total": 152,
+        "posts": 112,
         "pages": 19,
         "categories": 12,
         "post_types": {
             "encyclopedia": 21,
             "page": 19,
-            "post": 94
+            "post": 112
         },
         "taxonomies": 4
     },
     "items": [
+        {
+            "id": 3572,
+            "title": "Coming Soon &#8211; در حال آماده کردن این صفحه هستم",
+            "url": "https://djh.ir/coming-soon",
+            "type": "post",
+            "modified": "2026-11-30T11:28:17+00:00",
+            "categories": [
+                "داریوش نوشته و پست های اختصاصی"
+            ],
+            "tags": [],
+            "taxonomies": {
+                "category": [
+                    "داریوش نوشته و پست های اختصاصی"
+                ],
+                "post_tag": [],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3564,
+            "title": "گیم پلی و داستان کامل بازی استرو بات (Astro Bot)",
+            "url": "https://djh.ir/astro-bot-full-gameplay-story",
+            "type": "post",
+            "modified": "2026-11-30T09:55:30+00:00",
+            "categories": [
+                "گیمینگ، کامپیوتر، کنسول و Emulator"
+            ],
+            "tags": [
+                "Astro Bot",
+                "بازی های داستانی",
+                "پلی استیشن ۵",
+                "داستان بازی",
+                "زیرنویس فارسی",
+                "گیم پلی"
+            ],
+            "taxonomies": {
+                "category": [
+                    "گیمینگ، کامپیوتر، کنسول و Emulator"
+                ],
+                "post_tag": [
+                    "Astro Bot",
+                    "بازی های داستانی",
+                    "پلی استیشن ۵",
+                    "داستان بازی",
+                    "زیرنویس فارسی",
+                    "گیم پلی"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 668,
+            "title": "آموزش مبانی کامپیوتر صفر تا صد",
+            "url": "https://djh.ir/computer-fundamentals-zero-to-hero",
+            "type": "post",
+            "modified": "2026-11-29T20:26:12+00:00",
+            "categories": [
+                "سیستم عامل و زیر ساخت ها"
+            ],
+            "tags": [
+                "Driver"
+            ],
+            "taxonomies": {
+                "category": [
+                    "سیستم عامل و زیر ساخت ها"
+                ],
+                "post_tag": [
+                    "Driver"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3546,
+            "title": "دوره آموزش رایگان المنتور و وردپرس",
+            "url": "https://djh.ir/free-elementor-wordpress-course",
+            "type": "post",
+            "modified": "2026-11-29T17:39:51+00:00",
+            "categories": [
+                "دوره های رایگان داریوش حقیقی"
+            ],
+            "tags": [
+                "Elementor",
+                "WordPress",
+                "آموزش وردپرس",
+                "دوره رایگان",
+                "طراحی سایت"
+            ],
+            "taxonomies": {
+                "category": [
+                    "دوره های رایگان داریوش حقیقی"
+                ],
+                "post_tag": [
+                    "Elementor",
+                    "WordPress",
+                    "آموزش وردپرس",
+                    "دوره رایگان",
+                    "طراحی سایت"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3555,
+            "title": "تست اتصال اینترنت و شبکه با موبایل و کامپیوتر",
+            "url": "https://djh.ir/network-internet-check",
+            "type": "post",
+            "modified": "2026-11-29T17:37:29+00:00",
+            "categories": [
+                "داریوش نوشته و پست های اختصاصی",
+                "سیستم عامل و زیر ساخت ها"
+            ],
+            "tags": [
+                "DNS",
+                "اینترنت",
+                "پینگ",
+                "شبکه کامپیوتر",
+                "عیب‌یابی شبکه"
+            ],
+            "taxonomies": {
+                "category": [
+                    "داریوش نوشته و پست های اختصاصی",
+                    "سیستم عامل و زیر ساخت ها"
+                ],
+                "post_tag": [
+                    "DNS",
+                    "اینترنت",
+                    "پینگ",
+                    "شبکه کامپیوتر",
+                    "عیب‌یابی شبکه"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3538,
+            "title": "دوره رایگان آموزش لینوکس ( اوبونتو ) با داریوش حقیقی",
+            "url": "https://djh.ir/linux-ubuntu-free-course",
+            "type": "post",
+            "modified": "2026-11-26T10:12:14+00:00",
+            "categories": [
+                "دوره های رایگان داریوش حقیقی"
+            ],
+            "tags": [
+                "Linux",
+                "SSH",
+                "Ubuntu",
+                "آموزش",
+                "دوره رایگان"
+            ],
+            "taxonomies": {
+                "category": [
+                    "دوره های رایگان داریوش حقیقی"
+                ],
+                "post_tag": [
+                    "Linux",
+                    "SSH",
+                    "Ubuntu",
+                    "آموزش",
+                    "دوره رایگان"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3520,
+            "title": "موشکافی دردسرهای ارتباط مشتری و برنامه‌نویس",
+            "url": "https://djh.ir/client-developer-communication",
+            "type": "post",
+            "modified": "2026-11-22T17:49:07+00:00",
+            "categories": [
+                "داریوش نوشته و پست های اختصاصی"
+            ],
+            "tags": [
+                "ارتباط با مشتری",
+                "برنامه نویسی",
+                "توسعه نرم افزار",
+                "مدیریت پروژه",
+                "مدیریت تغییرات"
+            ],
+            "taxonomies": {
+                "category": [
+                    "داریوش نوشته و پست های اختصاصی"
+                ],
+                "post_tag": [
+                    "ارتباط با مشتری",
+                    "برنامه نویسی",
+                    "توسعه نرم افزار",
+                    "مدیریت پروژه",
+                    "مدیریت تغییرات"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3510,
+            "title": "بررسی و آموزش برنامه Dimmer تنظیم روشنایی مانیتور",
+            "url": "https://djh.ir/dimmer-monitor-brightness",
+            "type": "post",
+            "modified": "2026-11-20T17:51:47+00:00",
+            "categories": [
+                "نرم افزار و برنامه ها (معرفی و بررسی)"
+            ],
+            "tags": [
+                "Dimmer",
+                "تنظیم نور مانیتور",
+                "کاهش نور صفحه نمایش",
+                "مانیتور چندگانه",
+                "نرم افزار ویندوز"
+            ],
+            "taxonomies": {
+                "category": [
+                    "نرم افزار و برنامه ها (معرفی و بررسی)"
+                ],
+                "post_tag": [
+                    "Dimmer",
+                    "تنظیم نور مانیتور",
+                    "کاهش نور صفحه نمایش",
+                    "مانیتور چندگانه",
+                    "نرم افزار ویندوز"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3501,
+            "title": "معرفی و آموزش PingInfoView برای مانیتورینگ شبکه",
+            "url": "https://djh.ir/pinginfoview-network-monitoring",
+            "type": "post",
+            "modified": "2026-11-17T18:49:14+00:00",
+            "categories": [
+                "نرم افزار و برنامه ها (معرفی و بررسی)"
+            ],
+            "tags": [
+                "Packet Loss",
+                "PingInfoView",
+                "ابزارهای NirSoft",
+                "تست پینگ",
+                "عیب‌یابی شبکه",
+                "مانیتورینگ شبکه"
+            ],
+            "taxonomies": {
+                "category": [
+                    "نرم افزار و برنامه ها (معرفی و بررسی)"
+                ],
+                "post_tag": [
+                    "Packet Loss",
+                    "PingInfoView",
+                    "ابزارهای NirSoft",
+                    "تست پینگ",
+                    "عیب‌یابی شبکه",
+                    "مانیتورینگ شبکه"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3488,
+            "title": "انواع کش سرور در وردپرس و تأثیر آن بر سرعت سایت",
+            "url": "https://djh.ir/wordpress-server-cache-types",
+            "type": "post",
+            "modified": "2026-11-14T17:49:29+00:00",
+            "categories": [
+                "وردپرس ( آموزش افزونه ها و برنامه نویسی )"
+            ],
+            "tags": [
+                "Core Web Vitals",
+                "LiteSpeed Cache",
+                "php",
+                "Redis",
+                "WordPress",
+                "کش وردپرس"
+            ],
+            "taxonomies": {
+                "category": [
+                    "وردپرس ( آموزش افزونه ها و برنامه نویسی )"
+                ],
+                "post_tag": [
+                    "Core Web Vitals",
+                    "LiteSpeed Cache",
+                    "php",
+                    "Redis",
+                    "WordPress",
+                    "کش وردپرس"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3480,
+            "title": "اصول طراحی پایگاه داده برای برنامه‌نویسان",
+            "url": "https://djh.ir/database-design-principles",
+            "type": "post",
+            "modified": "2026-11-12T09:24:23+00:00",
+            "categories": [
+                "برنامه نویسی بک اند (Backend)"
+            ],
+            "tags": [
+                "backend development",
+                "Database Migration",
+                "PostgreSQL",
+                "sql",
+                "طراحی پایگاه داده"
+            ],
+            "taxonomies": {
+                "category": [
+                    "برنامه نویسی بک اند (Backend)"
+                ],
+                "post_tag": [
+                    "backend development",
+                    "Database Migration",
+                    "PostgreSQL",
+                    "sql",
+                    "طراحی پایگاه داده"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3470,
+            "title": "مقایسه لینوکس و ویندوز &#8211; تفاوت‌ها، مزایا و معایب",
+            "url": "https://djh.ir/linux-vs-windows",
+            "type": "post",
+            "modified": "2026-11-10T17:33:46+00:00",
+            "categories": [
+                "سیستم عامل و زیر ساخت ها"
+            ],
+            "tags": [
+                "Windows",
+                "امنیت سیستم عامل",
+                "سیستم عامل",
+                "گیمینگ",
+                "لینوکس"
+            ],
+            "taxonomies": {
+                "category": [
+                    "سیستم عامل و زیر ساخت ها"
+                ],
+                "post_tag": [
+                    "Windows",
+                    "امنیت سیستم عامل",
+                    "سیستم عامل",
+                    "گیمینگ",
+                    "لینوکس"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3461,
+            "title": "پیلار کلاستر چیست؟ راهنمای لینک‌سازی",
+            "url": "https://djh.ir/pillar-cluster-content",
+            "type": "post",
+            "modified": "2026-11-08T17:37:30+00:00",
+            "categories": [
+                "سئو و بهینه سازی موتور های جستجو",
+                "وردپرس ( آموزش افزونه ها و برنامه نویسی )"
+            ],
+            "tags": [
+                "SEO Audit",
+                "تحقیق کلمات کلیدی",
+                "سئو وردپرس",
+                "لینک‌سازی داخلی"
+            ],
+            "taxonomies": {
+                "category": [
+                    "سئو و بهینه سازی موتور های جستجو",
+                    "وردپرس ( آموزش افزونه ها و برنامه نویسی )"
+                ],
+                "post_tag": [
+                    "SEO Audit",
+                    "تحقیق کلمات کلیدی",
+                    "سئو وردپرس",
+                    "لینک‌سازی داخلی"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3453,
+            "title": "دانلود بکاپ حجیم با VPS و IIS در ویندوز سرور ۲۰۲۵",
+            "url": "https://djh.ir/large-backup-iis-windows-server-2025",
+            "type": "post",
+            "modified": "2026-11-06T15:54:29+00:00",
+            "categories": [
+                "داریوش نوشته و پست های اختصاصی",
+                "سیستم عامل و زیر ساخت ها",
+                "وردپرس ( آموزش افزونه ها و برنامه نویسی )"
+            ],
+            "tags": [
+                "بک آپ",
+                "دانلود",
+                "سرور اروپا"
+            ],
+            "taxonomies": {
+                "category": [
+                    "داریوش نوشته و پست های اختصاصی",
+                    "سیستم عامل و زیر ساخت ها",
+                    "وردپرس ( آموزش افزونه ها و برنامه نویسی )"
+                ],
+                "post_tag": [
+                    "بک آپ",
+                    "دانلود",
+                    "سرور اروپا"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3441,
+            "title": "تحلیل هدف جست‌وجو و رقبا",
+            "url": "https://djh.ir/search-intent-serp-page-selection",
+            "type": "post",
+            "modified": "2026-11-03T19:42:47+00:00",
+            "categories": [
+                "سئو و بهینه سازی موتور های جستجو"
+            ],
+            "tags": [
+                "Keyword Mapping",
+                "Search Intent",
+                "تحلیل SERP",
+                "تحلیل رقبا",
+                "سئو محتوا"
+            ],
+            "taxonomies": {
+                "category": [
+                    "سئو و بهینه سازی موتور های جستجو"
+                ],
+                "post_tag": [
+                    "Keyword Mapping",
+                    "Search Intent",
+                    "تحلیل SERP",
+                    "تحلیل رقبا",
+                    "سئو محتوا"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3427,
+            "title": "آموزش تحقیق کلمات کلیدی و طراحی نقشه",
+            "url": "https://djh.ir/keyword-research-content-map",
+            "type": "post",
+            "modified": "2026-11-01T17:57:33+00:00",
+            "categories": [
+                "سئو و بهینه سازی موتور های جستجو"
+            ],
+            "tags": [
+                "Google Search Console",
+                "Keyword Clustering",
+                "Search Intent",
+                "تحقیق کلمات کلیدی",
+                "سئو محتوا",
+                "نقشه محتوایی"
+            ],
+            "taxonomies": {
+                "category": [
+                    "سئو و بهینه سازی موتور های جستجو"
+                ],
+                "post_tag": [
+                    "Google Search Console",
+                    "Keyword Clustering",
+                    "Search Intent",
+                    "تحقیق کلمات کلیدی",
+                    "سئو محتوا",
+                    "نقشه محتوایی"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3413,
+            "title": "دوره آموزش رایگان Microsoft 365",
+            "url": "https://djh.ir/free-microsoft-365-course",
+            "type": "post",
+            "modified": "2026-10-29T12:18:59+00:00",
+            "categories": [
+                "دوره های رایگان داریوش حقیقی",
+                "نرم افزار و برنامه ها (معرفی و بررسی)"
+            ],
+            "tags": [
+                "Microsoft 365",
+                "Microsoft Designer",
+                "Microsoft Forms",
+                "Microsoft OneDrive",
+                "Microsoft OneNote",
+                "Microsoft Outlook",
+                "Microsoft Teams",
+                "آموزش",
+                "دوره رایگان"
+            ],
+            "taxonomies": {
+                "category": [
+                    "دوره های رایگان داریوش حقیقی",
+                    "نرم افزار و برنامه ها (معرفی و بررسی)"
+                ],
+                "post_tag": [
+                    "Microsoft 365",
+                    "Microsoft Designer",
+                    "Microsoft Forms",
+                    "Microsoft OneDrive",
+                    "Microsoft OneNote",
+                    "Microsoft Outlook",
+                    "Microsoft Teams",
+                    "آموزش",
+                    "دوره رایگان"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 618,
+            "title": "آموزش لینوکس صفر تا صد &#8211; Ubuntu 25",
+            "url": "https://djh.ir/linux-zero-to-hero",
+            "type": "post",
+            "modified": "2026-10-27T07:42:51+00:00",
+            "categories": [
+                "سیستم عامل و زیر ساخت ها"
+            ],
+            "tags": [
+                "Bash",
+                "DevOps",
+                "Network",
+                "Shell"
+            ],
+            "taxonomies": {
+                "category": [
+                    "سیستم عامل و زیر ساخت ها"
+                ],
+                "post_tag": [
+                    "Bash",
+                    "DevOps",
+                    "Network",
+                    "Shell"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3402,
+            "title": "کاربردهای هوش مصنوعی در تولید محتوا",
+            "url": "https://djh.ir/ai-content-creation-applications",
+            "type": "post",
+            "modified": "2026-10-27T05:55:26+00:00",
+            "categories": [
+                "هوش مصنوعی و موارد مرتبط"
+            ],
+            "tags": [
+                "ابزارهای هوش مصنوعی",
+                "پرامپت نویسی",
+                "تولید محتوا با هوش مصنوعی",
+                "سئو محتوا",
+                "محتوای مولد"
+            ],
+            "taxonomies": {
+                "category": [
+                    "هوش مصنوعی و موارد مرتبط"
+                ],
+                "post_tag": [
+                    "ابزارهای هوش مصنوعی",
+                    "پرامپت نویسی",
+                    "تولید محتوا با هوش مصنوعی",
+                    "سئو محتوا",
+                    "محتوای مولد"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3387,
+            "title": "هوش مصنوعی چیست؟ مفاهیم، انواع و کاربردها",
+            "url": "https://djh.ir/what-is-ai",
+            "type": "post",
+            "modified": "2026-10-22T15:33:37+00:00",
+            "categories": [
+                "هوش مصنوعی و موارد مرتبط"
+            ],
+            "tags": [
+                "برنامه‌نویسی با هوش مصنوعی",
+                "پرامپت نویسی",
+                "هوش مصنوعی مولد"
+            ],
+            "taxonomies": {
+                "category": [
+                    "هوش مصنوعی و موارد مرتبط"
+                ],
+                "post_tag": [
+                    "برنامه‌نویسی با هوش مصنوعی",
+                    "پرامپت نویسی",
+                    "هوش مصنوعی مولد"
+                ],
+                "post_format": []
+            }
+        },
         {
             "id": 3375,
             "title": "دوره رایگان آموزش PHP + AI",
@@ -3310,56 +3904,6 @@
             }
         },
         {
-            "id": 668,
-            "title": "آموزش مبانی کامپیوتر صفر تا صد",
-            "url": "https://djh.ir/computer-fundamentals-zero-to-hero",
-            "type": "post",
-            "modified": "2026-07-17T11:28:17+00:00",
-            "categories": [
-                "سیستم عامل و زیر ساخت ها"
-            ],
-            "tags": [
-                "Driver"
-            ],
-            "taxonomies": {
-                "category": [
-                    "سیستم عامل و زیر ساخت ها"
-                ],
-                "post_tag": [
-                    "Driver"
-                ],
-                "post_format": []
-            }
-        },
-        {
-            "id": 618,
-            "title": "آموزش لینوکس صفر تا صد &#8211; Ubuntu 25",
-            "url": "https://djh.ir/linux-zero-to-hero",
-            "type": "post",
-            "modified": "2026-07-17T11:26:55+00:00",
-            "categories": [
-                "سیستم عامل و زیر ساخت ها"
-            ],
-            "tags": [
-                "Bash",
-                "DevOps",
-                "Network",
-                "Shell"
-            ],
-            "taxonomies": {
-                "category": [
-                    "سیستم عامل و زیر ساخت ها"
-                ],
-                "post_tag": [
-                    "Bash",
-                    "DevOps",
-                    "Network",
-                    "Shell"
-                ],
-                "post_format": []
-            }
-        },
-        {
             "id": 579,
             "title": "آموزش ویندوز صفر تا صد ( ویندوز 11 )",
             "url": "https://djh.ir/windows-zero-to-hero",
@@ -3564,7 +4108,7 @@
             "name": "برنامه نویسی بک اند (Backend)",
             "slug": "backend-development",
             "url": "https://djh.ir/category/backend-development",
-            "count": 9
+            "count": 10
         },
         {
             "id": 551,
@@ -3592,56 +4136,56 @@
             "name": "داریوش نوشته و پست های اختصاصی",
             "slug": "djh",
             "url": "https://djh.ir/category/djh",
-            "count": 8
+            "count": 12
         },
         {
             "id": 1527,
             "name": "دوره های رایگان داریوش حقیقی",
             "slug": "courses",
             "url": "https://djh.ir/category/courses",
-            "count": 3
+            "count": 6
         },
         {
             "id": 1025,
             "name": "سئو و بهینه سازی موتور های جستجو",
             "slug": "seo",
             "url": "https://djh.ir/category/seo",
-            "count": 10
+            "count": 13
         },
         {
             "id": 565,
             "name": "سیستم عامل و زیر ساخت ها",
             "slug": "os-infrastructure",
             "url": "https://djh.ir/category/os-infrastructure",
-            "count": 22
+            "count": 25
         },
         {
             "id": 1349,
             "name": "گیمینگ، کامپیوتر، کنسول و Emulator",
             "slug": "gaming",
             "url": "https://djh.ir/category/gaming",
-            "count": 6
+            "count": 7
         },
         {
             "id": 1307,
             "name": "نرم افزار و برنامه ها (معرفی و بررسی)",
             "slug": "software",
             "url": "https://djh.ir/category/software",
-            "count": 30
+            "count": 33
         },
         {
             "id": 1998,
             "name": "هوش مصنوعی و موارد مرتبط",
             "slug": "ai",
             "url": "https://djh.ir/category/ai",
-            "count": 2
+            "count": 4
         },
         {
             "id": 511,
             "name": "وردپرس ( آموزش افزونه ها و برنامه نویسی )",
             "slug": "wordpress",
             "url": "https://djh.ir/category/wordpress",
-            "count": 8
+            "count": 11
         }
     ],
     "post_types": [
@@ -3657,7 +4201,7 @@
                 "name": "برنامه نویسی بک اند (Backend)",
                 "slug": "backend-development",
                 "url": "https://djh.ir/category/backend-development",
-                "count": 9
+                "count": 10
             },
             {
                 "id": 551,
@@ -3685,56 +4229,56 @@
                 "name": "داریوش نوشته و پست های اختصاصی",
                 "slug": "djh",
                 "url": "https://djh.ir/category/djh",
-                "count": 8
+                "count": 12
             },
             {
                 "id": 1527,
                 "name": "دوره های رایگان داریوش حقیقی",
                 "slug": "courses",
                 "url": "https://djh.ir/category/courses",
-                "count": 3
+                "count": 6
             },
             {
                 "id": 1025,
                 "name": "سئو و بهینه سازی موتور های جستجو",
                 "slug": "seo",
                 "url": "https://djh.ir/category/seo",
-                "count": 10
+                "count": 13
             },
             {
                 "id": 565,
                 "name": "سیستم عامل و زیر ساخت ها",
                 "slug": "os-infrastructure",
                 "url": "https://djh.ir/category/os-infrastructure",
-                "count": 22
+                "count": 25
             },
             {
                 "id": 1349,
                 "name": "گیمینگ، کامپیوتر، کنسول و Emulator",
                 "slug": "gaming",
                 "url": "https://djh.ir/category/gaming",
-                "count": 6
+                "count": 7
             },
             {
                 "id": 1307,
                 "name": "نرم افزار و برنامه ها (معرفی و بررسی)",
                 "slug": "software",
                 "url": "https://djh.ir/category/software",
-                "count": 30
+                "count": 33
             },
             {
                 "id": 1998,
                 "name": "هوش مصنوعی و موارد مرتبط",
                 "slug": "ai",
                 "url": "https://djh.ir/category/ai",
-                "count": 2
+                "count": 4
             },
             {
                 "id": 511,
                 "name": "وردپرس ( آموزش افزونه ها و برنامه نویسی )",
                 "slug": "wordpress",
                 "url": "https://djh.ir/category/wordpress",
-                "count": 8
+                "count": 11
             }
         ],
         "encyclopedia_topic": [
@@ -4554,6 +5098,13 @@
                 "count": 1
             },
             {
+                "id": 2114,
+                "name": "Astro Bot",
+                "slug": "astro-bot",
+                "url": "https://djh.ir/tag/astro-bot",
+                "count": 1
+            },
+            {
                 "id": 1129,
                 "name": "audio encoding",
                 "slug": "audio-encoding",
@@ -4600,7 +5151,7 @@
                 "name": "backend development",
                 "slug": "backend-development",
                 "url": "https://djh.ir/tag/backend-development",
-                "count": 3
+                "count": 4
             },
             {
                 "id": 755,
@@ -4733,7 +5284,7 @@
                 "name": "Core Web Vitals",
                 "slug": "core-web-vitals",
                 "url": "https://djh.ir/tag/core-web-vitals",
-                "count": 7
+                "count": 8
             },
             {
                 "id": 1858,
@@ -4755,6 +5306,13 @@
                 "slug": "daily-posts",
                 "url": "https://djh.ir/tag/daily-posts",
                 "count": 2
+            },
+            {
+                "id": 2062,
+                "name": "Database Migration",
+                "slug": "database-migration",
+                "url": "https://djh.ir/tag/database-migration",
+                "count": 1
             },
             {
                 "id": 1655,
@@ -4782,6 +5340,13 @@
                 "name": "DHCP",
                 "slug": "dhcp",
                 "url": "https://djh.ir/tag/dhcp",
+                "count": 1
+            },
+            {
+                "id": 2080,
+                "name": "Dimmer",
+                "slug": "dimmer",
+                "url": "https://djh.ir/tag/dimmer",
                 "count": 1
             },
             {
@@ -4831,7 +5396,7 @@
                 "name": "DNS",
                 "slug": "dns",
                 "url": "https://djh.ir/tag/dns",
-                "count": 2
+                "count": 3
             },
             {
                 "id": 785,
@@ -4846,6 +5411,13 @@
                 "slug": "duplicate-manager",
                 "url": "https://djh.ir/tag/duplicate-manager",
                 "count": 2
+            },
+            {
+                "id": 2106,
+                "name": "Elementor",
+                "slug": "elementor",
+                "url": "https://djh.ir/tag/elementor",
+                "count": 1
             },
             {
                 "id": 1706,
@@ -4992,7 +5564,7 @@
                 "name": "Google Search Console",
                 "slug": "google-search-console",
                 "url": "https://djh.ir/tag/google-search-console",
-                "count": 5
+                "count": 6
             },
             {
                 "id": 1948,
@@ -5072,10 +5644,31 @@
                 "count": 1
             },
             {
+                "id": 2032,
+                "name": "Keyword Clustering",
+                "slug": "keyword-clustering",
+                "url": "https://djh.ir/tag/keyword-clustering",
+                "count": 1
+            },
+            {
+                "id": 2040,
+                "name": "Keyword Mapping",
+                "slug": "keyword-mapping",
+                "url": "https://djh.ir/tag/keyword-mapping",
+                "count": 1
+            },
+            {
                 "id": 1796,
                 "name": "Linux",
                 "slug": "linux",
                 "url": "https://djh.ir/tag/linux",
+                "count": 2
+            },
+            {
+                "id": 2068,
+                "name": "LiteSpeed Cache",
+                "slug": "litespeed-cache",
+                "url": "https://djh.ir/tag/litespeed-cache",
                 "count": 1
             },
             {
@@ -5105,6 +5698,55 @@
                 "slug": "metadata",
                 "url": "https://djh.ir/tag/metadata",
                 "count": 2
+            },
+            {
+                "id": 2018,
+                "name": "Microsoft 365",
+                "slug": "microsoft-365",
+                "url": "https://djh.ir/tag/microsoft-365",
+                "count": 1
+            },
+            {
+                "id": 2028,
+                "name": "Microsoft Designer",
+                "slug": "microsoft-designer",
+                "url": "https://djh.ir/tag/microsoft-designer",
+                "count": 1
+            },
+            {
+                "id": 2026,
+                "name": "Microsoft Forms",
+                "slug": "microsoft-forms",
+                "url": "https://djh.ir/tag/microsoft-forms",
+                "count": 1
+            },
+            {
+                "id": 2030,
+                "name": "Microsoft OneDrive",
+                "slug": "microsoft-onedrive",
+                "url": "https://djh.ir/tag/microsoft-onedrive",
+                "count": 1
+            },
+            {
+                "id": 2024,
+                "name": "Microsoft OneNote",
+                "slug": "microsoft-onenote",
+                "url": "https://djh.ir/tag/microsoft-onenote",
+                "count": 1
+            },
+            {
+                "id": 2020,
+                "name": "Microsoft Outlook",
+                "slug": "microsoft-outlook",
+                "url": "https://djh.ir/tag/microsoft-outlook",
+                "count": 1
+            },
+            {
+                "id": 2022,
+                "name": "Microsoft Teams",
+                "slug": "microsoft-teams",
+                "url": "https://djh.ir/tag/microsoft-teams",
+                "count": 1
             },
             {
                 "id": 1145,
@@ -5184,6 +5826,13 @@
                 "count": 1
             },
             {
+                "id": 2078,
+                "name": "Packet Loss",
+                "slug": "packet-loss",
+                "url": "https://djh.ir/tag/packet-loss",
+                "count": 1
+            },
+            {
                 "id": 1704,
                 "name": "PC Gaming",
                 "slug": "pc-gaming",
@@ -5195,7 +5844,14 @@
                 "name": "php",
                 "slug": "php",
                 "url": "https://djh.ir/tag/php",
-                "count": 6
+                "count": 7
+            },
+            {
+                "id": 2070,
+                "name": "PingInfoView",
+                "slug": "pinginfoview",
+                "url": "https://djh.ir/tag/pinginfoview",
+                "count": 1
             },
             {
                 "id": 1902,
@@ -5216,6 +5872,13 @@
                 "name": "POCO X3",
                 "slug": "poco-x3",
                 "url": "https://djh.ir/tag/poco-x3",
+                "count": 1
+            },
+            {
+                "id": 2060,
+                "name": "PostgreSQL",
+                "slug": "postgresql",
+                "url": "https://djh.ir/tag/postgresql",
                 "count": 1
             },
             {
@@ -5268,6 +5931,13 @@
                 "count": 1
             },
             {
+                "id": 2066,
+                "name": "Redis",
+                "slug": "redis",
+                "url": "https://djh.ir/tag/redis",
+                "count": 1
+            },
+            {
                 "id": 1938,
                 "name": "Remote Desktop",
                 "slug": "remote-desktop",
@@ -5310,6 +5980,13 @@
                 "count": 1
             },
             {
+                "id": 2034,
+                "name": "Search Intent",
+                "slug": "search-intent",
+                "url": "https://djh.ir/tag/search-intent",
+                "count": 2
+            },
+            {
                 "id": 1027,
                 "name": "SEO",
                 "slug": "seo",
@@ -5321,7 +5998,7 @@
                 "name": "SEO Audit",
                 "slug": "seo-audit",
                 "url": "https://djh.ir/tag/seo-audit",
-                "count": 1
+                "count": 2
             },
             {
                 "id": 447,
@@ -5363,7 +6040,7 @@
                 "name": "sql",
                 "slug": "sql",
                 "url": "https://djh.ir/tag/sql",
-                "count": 2
+                "count": 3
             },
             {
                 "id": 1575,
@@ -5377,7 +6054,7 @@
                 "name": "SSH",
                 "slug": "ssh",
                 "url": "https://djh.ir/tag/ssh",
-                "count": 2
+                "count": 3
             },
             {
                 "id": 1920,
@@ -5468,7 +6145,7 @@
                 "name": "Ubuntu",
                 "slug": "ubuntu",
                 "url": "https://djh.ir/tag/ubuntu",
-                "count": 1
+                "count": 2
             },
             {
                 "id": 1942,
@@ -5566,7 +6243,7 @@
                 "name": "Windows",
                 "slug": "windows",
                 "url": "https://djh.ir/tag/windows",
-                "count": 10
+                "count": 11
             },
             {
                 "id": 1912,
@@ -5622,7 +6299,7 @@
                 "name": "WordPress",
                 "slug": "wordpress",
                 "url": "https://djh.ir/tag/wordpress",
-                "count": 10
+                "count": 12
             },
             {
                 "id": 463,
@@ -5657,7 +6334,7 @@
                 "name": "آموزش",
                 "slug": "%d8%a2%d9%85%d9%88%d8%b2%d8%b4",
                 "url": "https://djh.ir/tag/%d8%a2%d9%85%d9%88%d8%b2%d8%b4",
-                "count": 1
+                "count": 3
             },
             {
                 "id": 597,
@@ -5678,7 +6355,14 @@
                 "name": "آموزش وردپرس",
                 "slug": "%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3",
                 "url": "https://djh.ir/tag/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3",
-                "count": 3
+                "count": 4
+            },
+            {
+                "id": 2074,
+                "name": "ابزارهای NirSoft",
+                "slug": "%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1%d9%87%d8%a7%db%8c-nirsoft",
+                "url": "https://djh.ir/tag/%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1%d9%87%d8%a7%db%8c-nirsoft",
+                "count": 1
             },
             {
                 "id": 1866,
@@ -5695,6 +6379,13 @@
                 "count": 1
             },
             {
+                "id": 2012,
+                "name": "ابزارهای هوش مصنوعی",
+                "slug": "%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1%d9%87%d8%a7%db%8c-%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c",
+                "url": "https://djh.ir/tag/%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1%d9%87%d8%a7%db%8c-%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c",
+                "count": 1
+            },
+            {
                 "id": 1633,
                 "name": "اتوماسیون",
                 "slug": "%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%b3%db%8c%d9%88%d9%86",
@@ -5707,6 +6398,13 @@
                 "slug": "%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%b3%db%8c%d9%88%d9%86-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
                 "url": "https://djh.ir/tag/%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%b3%db%8c%d9%88%d9%86-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
                 "count": 6
+            },
+            {
+                "id": 2094,
+                "name": "ارتباط با مشتری",
+                "slug": "%d8%a7%d8%b1%d8%aa%d8%a8%d8%a7%d8%b7-%d8%a8%d8%a7-%d9%85%d8%b4%d8%aa%d8%b1%db%8c",
+                "url": "https://djh.ir/tag/%d8%a7%d8%b1%d8%aa%d8%a8%d8%a7%d8%b7-%d8%a8%d8%a7-%d9%85%d8%b4%d8%aa%d8%b1%db%8c",
+                "count": 1
             },
             {
                 "id": 1960,
@@ -5765,6 +6463,13 @@
                 "count": 1
             },
             {
+                "id": 2052,
+                "name": "امنیت سیستم عامل",
+                "slug": "%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%b9%d8%a7%d9%85%d9%84",
+                "url": "https://djh.ir/tag/%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%b9%d8%a7%d9%85%d9%84",
+                "count": 1
+            },
+            {
                 "id": 1970,
                 "name": "امنیت شبکه",
                 "slug": "%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d8%b4%d8%a8%da%a9%d9%87",
@@ -5786,11 +6491,25 @@
                 "count": 1
             },
             {
+                "id": 2110,
+                "name": "اینترنت",
+                "slug": "%d8%a7%db%8c%d9%86%d8%aa%d8%b1%d9%86%d8%aa",
+                "url": "https://djh.ir/tag/%d8%a7%db%8c%d9%86%d8%aa%d8%b1%d9%86%d8%aa",
+                "count": 1
+            },
+            {
                 "id": 1355,
                 "name": "بازی اندروید",
                 "slug": "%d8%a8%d8%a7%d8%b2%db%8c-%d8%a7%d9%86%d8%af%d8%b1%d9%88%db%8c%d8%af",
                 "url": "https://djh.ir/tag/%d8%a8%d8%a7%d8%b2%db%8c-%d8%a7%d9%86%d8%af%d8%b1%d9%88%db%8c%d8%af",
                 "count": 2
+            },
+            {
+                "id": 2124,
+                "name": "بازی های داستانی",
+                "slug": "%d8%a8%d8%a7%d8%b2%db%8c-%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%db%8c",
+                "url": "https://djh.ir/tag/%d8%a8%d8%a7%d8%b2%db%8c-%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%db%8c",
+                "count": 1
             },
             {
                 "id": 1698,
@@ -5811,14 +6530,21 @@
                 "name": "برنامه نویسی",
                 "slug": "%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87-%d9%86%d9%88%db%8c%d8%b3%db%8c",
                 "url": "https://djh.ir/tag/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87-%d9%86%d9%88%db%8c%d8%b3%db%8c",
-                "count": 4
+                "count": 5
             },
             {
                 "id": 2004,
                 "name": "برنامه‌نویسی با هوش مصنوعی",
                 "slug": "%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87%d9%86%d9%88%db%8c%d8%b3%db%8c-%d8%a8%d8%a7-%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c",
                 "url": "https://djh.ir/tag/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87%d9%86%d9%88%db%8c%d8%b3%db%8c-%d8%a8%d8%a7-%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c",
-                "count": 3
+                "count": 4
+            },
+            {
+                "id": 2046,
+                "name": "بک آپ",
+                "slug": "%d8%a8%da%a9-%d8%a2%d9%be",
+                "url": "https://djh.ir/tag/%d8%a8%da%a9-%d8%a2%d9%be",
+                "count": 1
             },
             {
                 "id": 1191,
@@ -5867,7 +6593,7 @@
                 "name": "پرامپت نویسی",
                 "slug": "%d9%be%d8%b1%d8%a7%d9%85%d9%be%d8%aa-%d9%86%d9%88%db%8c%d8%b3%db%8c",
                 "url": "https://djh.ir/tag/%d9%be%d8%b1%d8%a7%d9%85%d9%be%d8%aa-%d9%86%d9%88%db%8c%d8%b3%db%8c",
-                "count": 2
+                "count": 4
             },
             {
                 "id": 1573,
@@ -5884,10 +6610,38 @@
                 "count": 3
             },
             {
+                "id": 2118,
+                "name": "پلی استیشن ۵",
+                "slug": "%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-%db%b5",
+                "url": "https://djh.ir/tag/%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-%db%b5",
+                "count": 1
+            },
+            {
+                "id": 2112,
+                "name": "پینگ",
+                "slug": "%d9%be%db%8c%d9%86%da%af",
+                "url": "https://djh.ir/tag/%d9%be%db%8c%d9%86%da%af",
+                "count": 1
+            },
+            {
                 "id": 1888,
                 "name": "تحقیق کلمات کلیدی",
                 "slug": "%d8%aa%d8%ad%d9%82%db%8c%d9%82-%da%a9%d9%84%d9%85%d8%a7%d8%aa-%da%a9%d9%84%db%8c%d8%af%db%8c",
                 "url": "https://djh.ir/tag/%d8%aa%d8%ad%d9%82%db%8c%d9%82-%da%a9%d9%84%d9%85%d8%a7%d8%aa-%da%a9%d9%84%db%8c%d8%af%db%8c",
+                "count": 3
+            },
+            {
+                "id": 2038,
+                "name": "تحلیل SERP",
+                "slug": "%d8%aa%d8%ad%d9%84%db%8c%d9%84-serp",
+                "url": "https://djh.ir/tag/%d8%aa%d8%ad%d9%84%db%8c%d9%84-serp",
+                "count": 1
+            },
+            {
+                "id": 2042,
+                "name": "تحلیل رقبا",
+                "slug": "%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d8%b1%d9%82%d8%a8%d8%a7",
+                "url": "https://djh.ir/tag/%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d8%b1%d9%82%d8%a8%d8%a7",
                 "count": 1
             },
             {
@@ -5895,6 +6649,13 @@
                 "name": "ترجمه زیرنویس",
                 "slug": "%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%b2%db%8c%d8%b1%d9%86%d9%88%db%8c%d8%b3",
                 "url": "https://djh.ir/tag/%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%b2%db%8c%d8%b1%d9%86%d9%88%db%8c%d8%b3",
+                "count": 1
+            },
+            {
+                "id": 2076,
+                "name": "تست پینگ",
+                "slug": "%d8%aa%d8%b3%d8%aa-%d9%be%db%8c%d9%86%da%af",
+                "url": "https://djh.ir/tag/%d8%aa%d8%b3%d8%aa-%d9%be%db%8c%d9%86%da%af",
                 "count": 1
             },
             {
@@ -5912,11 +6673,25 @@
                 "count": 1
             },
             {
+                "id": 2082,
+                "name": "تنظیم نور مانیتور",
+                "slug": "%d8%aa%d9%86%d8%b8%db%8c%d9%85-%d9%86%d9%88%d8%b1-%d9%85%d8%a7%d9%86%db%8c%d8%aa%d9%88%d8%b1",
+                "url": "https://djh.ir/tag/%d8%aa%d9%86%d8%b8%db%8c%d9%85-%d9%86%d9%88%d8%b1-%d9%85%d8%a7%d9%86%db%8c%d8%aa%d9%88%d8%b1",
+                "count": 1
+            },
+            {
                 "id": 545,
                 "name": "توسعه اختصاصی وردپرس",
                 "slug": "%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%a7%d8%ae%d8%aa%d8%b5%d8%a7%d8%b5%db%8c-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3",
                 "url": "https://djh.ir/tag/%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%a7%d8%ae%d8%aa%d8%b5%d8%a7%d8%b5%db%8c-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3",
                 "count": 2
+            },
+            {
+                "id": 2090,
+                "name": "توسعه نرم افزار",
+                "slug": "%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d9%86%d8%b1%d9%85-%d8%a7%d9%81%d8%b2%d8%a7%d8%b1",
+                "url": "https://djh.ir/tag/%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d9%86%d8%b1%d9%85-%d8%a7%d9%81%d8%b2%d8%a7%d8%b1",
+                "count": 1
             },
             {
                 "id": 2006,
@@ -5937,6 +6712,13 @@
                 "name": "توسعه وردپرس",
                 "slug": "%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3",
                 "url": "https://djh.ir/tag/%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3",
+                "count": 1
+            },
+            {
+                "id": 2010,
+                "name": "تولید محتوا با هوش مصنوعی",
+                "slug": "%d8%aa%d9%88%d9%84%db%8c%d8%af-%d9%85%d8%ad%d8%aa%d9%88%d8%a7-%d8%a8%d8%a7-%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c",
+                "url": "https://djh.ir/tag/%d8%aa%d9%88%d9%84%db%8c%d8%af-%d9%85%d8%ad%d8%aa%d9%88%d8%a7-%d8%a8%d8%a7-%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c",
                 "count": 1
             },
             {
@@ -5961,6 +6743,20 @@
                 "count": 7
             },
             {
+                "id": 2120,
+                "name": "داستان بازی",
+                "slug": "%d8%af%d8%a7%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%a7%d8%b2%db%8c",
+                "url": "https://djh.ir/tag/%d8%af%d8%a7%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%a7%d8%b2%db%8c",
+                "count": 1
+            },
+            {
+                "id": 2044,
+                "name": "دانلود",
+                "slug": "%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af",
+                "url": "https://djh.ir/tag/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af",
+                "count": 1
+            },
+            {
                 "id": 1936,
                 "name": "دسترسی از راه دور",
                 "slug": "%d8%af%d8%b3%d8%aa%d8%b1%d8%b3%db%8c-%d8%a7%d8%b2-%d8%b1%d8%a7%d9%87-%d8%af%d9%88%d8%b1",
@@ -5972,7 +6768,7 @@
                 "name": "دوره رایگان",
                 "slug": "%d8%af%d9%88%d8%b1%d9%87-%d8%b1%d8%a7%db%8c%da%af%d8%a7%d9%86",
                 "url": "https://djh.ir/tag/%d8%af%d9%88%d8%b1%d9%87-%d8%b1%d8%a7%db%8c%da%af%d8%a7%d9%86",
-                "count": 2
+                "count": 5
             },
             {
                 "id": 1629,
@@ -6010,6 +6806,13 @@
                 "count": 2
             },
             {
+                "id": 2122,
+                "name": "زیرنویس فارسی",
+                "slug": "%d8%b2%db%8c%d8%b1%d9%86%d9%88%db%8c%d8%b3-%d9%81%d8%a7%d8%b1%d8%b3%db%8c",
+                "url": "https://djh.ir/tag/%d8%b2%db%8c%d8%b1%d9%86%d9%88%db%8c%d8%b3-%d9%81%d8%a7%d8%b1%d8%b3%db%8c",
+                "count": 1
+            },
+            {
                 "id": 1700,
                 "name": "ژانر بازی",
                 "slug": "%da%98%d8%a7%d9%86%d8%b1-%d8%a8%d8%a7%d8%b2%db%8c",
@@ -6031,17 +6834,38 @@
                 "count": 1
             },
             {
+                "id": 2014,
+                "name": "سئو محتوا",
+                "slug": "%d8%b3%d8%a6%d9%88-%d9%85%d8%ad%d8%aa%d9%88%d8%a7",
+                "url": "https://djh.ir/tag/%d8%b3%d8%a6%d9%88-%d9%85%d8%ad%d8%aa%d9%88%d8%a7",
+                "count": 3
+            },
+            {
                 "id": 519,
                 "name": "سئو وردپرس",
                 "slug": "%d8%b3%d8%a6%d9%88-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3",
                 "url": "https://djh.ir/tag/%d8%b3%d8%a6%d9%88-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3",
-                "count": 2
+                "count": 3
             },
             {
                 "id": 1872,
                 "name": "سئوکار پاره‌وقت",
                 "slug": "%d8%b3%d8%a6%d9%88%da%a9%d8%a7%d8%b1-%d9%be%d8%a7%d8%b1%d9%87%d9%88%d9%82%d8%aa",
                 "url": "https://djh.ir/tag/%d8%b3%d8%a6%d9%88%da%a9%d8%a7%d8%b1-%d9%be%d8%a7%d8%b1%d9%87%d9%88%d9%82%d8%aa",
+                "count": 1
+            },
+            {
+                "id": 2048,
+                "name": "سرور اروپا",
+                "slug": "%d8%b3%d8%b1%d9%88%d8%b1-%d8%a7%d8%b1%d9%88%d9%be%d8%a7",
+                "url": "https://djh.ir/tag/%d8%b3%d8%b1%d9%88%d8%b1-%d8%a7%d8%b1%d9%88%d9%be%d8%a7",
+                "count": 1
+            },
+            {
+                "id": 2056,
+                "name": "سیستم عامل",
+                "slug": "%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%b9%d8%a7%d9%85%d9%84",
+                "url": "https://djh.ir/tag/%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%b9%d8%a7%d9%85%d9%84",
                 "count": 1
             },
             {
@@ -6059,6 +6883,13 @@
                 "count": 1
             },
             {
+                "id": 2108,
+                "name": "شبکه کامپیوتر",
+                "slug": "%d8%b4%d8%a8%da%a9%d9%87-%da%a9%d8%a7%d9%85%d9%be%db%8c%d9%88%d8%aa%d8%b1",
+                "url": "https://djh.ir/tag/%d8%b4%d8%a8%da%a9%d9%87-%da%a9%d8%a7%d9%85%d9%be%db%8c%d9%88%d8%aa%d8%b1",
+                "count": 1
+            },
+            {
                 "id": 1391,
                 "name": "شبیه ساز اندروید",
                 "slug": "%d8%b4%d8%a8%db%8c%d9%87-%d8%b3%d8%a7%d8%b2-%d8%a7%d9%86%d8%af%d8%b1%d9%88%db%8c%d8%af",
@@ -6066,11 +6897,18 @@
                 "count": 2
             },
             {
+                "id": 2058,
+                "name": "طراحی پایگاه داده",
+                "slug": "%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d9%be%d8%a7%db%8c%da%af%d8%a7%d9%87-%d8%af%d8%a7%d8%af%d9%87",
+                "url": "https://djh.ir/tag/%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d9%be%d8%a7%db%8c%da%af%d8%a7%d9%87-%d8%af%d8%a7%d8%af%d9%87",
+                "count": 1
+            },
+            {
                 "id": 517,
                 "name": "طراحی سایت",
                 "slug": "%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d8%b3%d8%a7%db%8c%d8%aa",
                 "url": "https://djh.ir/tag/%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d8%b3%d8%a7%db%8c%d8%aa",
-                "count": 7
+                "count": 8
             },
             {
                 "id": 713,
@@ -6098,7 +6936,7 @@
                 "name": "عیب‌یابی شبکه",
                 "slug": "%d8%b9%db%8c%d8%a8%db%8c%d8%a7%d8%a8%db%8c-%d8%b4%d8%a8%da%a9%d9%87",
                 "url": "https://djh.ir/tag/%d8%b9%db%8c%d8%a8%db%8c%d8%a7%d8%a8%db%8c-%d8%b4%d8%a8%da%a9%d9%87",
-                "count": 1
+                "count": 3
             },
             {
                 "id": 1940,
@@ -6143,10 +6981,38 @@
                 "count": 1
             },
             {
+                "id": 2088,
+                "name": "کاهش نور صفحه نمایش",
+                "slug": "%da%a9%d8%a7%d9%87%d8%b4-%d9%86%d9%88%d8%b1-%d8%b5%d9%81%d8%ad%d9%87-%d9%86%d9%85%d8%a7%db%8c%d8%b4",
+                "url": "https://djh.ir/tag/%da%a9%d8%a7%d9%87%d8%b4-%d9%86%d9%88%d8%b1-%d8%b5%d9%81%d8%ad%d9%87-%d9%86%d9%85%d8%a7%db%8c%d8%b4",
+                "count": 1
+            },
+            {
+                "id": 2064,
+                "name": "کش وردپرس",
+                "slug": "%da%a9%d8%b4-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3",
+                "url": "https://djh.ir/tag/%da%a9%d8%b4-%d9%88%d8%b1%d8%af%d9%be%d8%b1%d8%b3",
+                "count": 1
+            },
+            {
                 "id": 1988,
                 "name": "کلیپ‌بورد ویندوز",
                 "slug": "%da%a9%d9%84%db%8c%d9%be%d8%a8%d9%88%d8%b1%d8%af-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
                 "url": "https://djh.ir/tag/%da%a9%d9%84%db%8c%d9%be%d8%a8%d9%88%d8%b1%d8%af-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
+                "count": 1
+            },
+            {
+                "id": 2116,
+                "name": "گیم پلی",
+                "slug": "%da%af%db%8c%d9%85-%d9%be%d9%84%db%8c",
+                "url": "https://djh.ir/tag/%da%af%db%8c%d9%85-%d9%be%d9%84%db%8c",
+                "count": 1
+            },
+            {
+                "id": 2054,
+                "name": "گیمینگ",
+                "slug": "%da%af%db%8c%d9%85%db%8c%d9%86%da%af",
+                "url": "https://djh.ir/tag/%da%af%db%8c%d9%85%db%8c%d9%86%da%af",
                 "count": 1
             },
             {
@@ -6157,11 +7023,18 @@
                 "count": 1
             },
             {
+                "id": 2050,
+                "name": "لینک‌سازی داخلی",
+                "slug": "%d9%84%db%8c%d9%86%da%a9%d8%b3%d8%a7%d8%b2%db%8c-%d8%af%d8%a7%d8%ae%d9%84%db%8c",
+                "url": "https://djh.ir/tag/%d9%84%db%8c%d9%86%da%a9%d8%b3%d8%a7%d8%b2%db%8c-%d8%af%d8%a7%d8%ae%d9%84%db%8c",
+                "count": 1
+            },
+            {
                 "id": 1972,
                 "name": "لینوکس",
                 "slug": "%d9%84%db%8c%d9%86%d9%88%da%a9%d8%b3",
                 "url": "https://djh.ir/tag/%d9%84%db%8c%d9%86%d9%88%da%a9%d8%b3",
-                "count": 1
+                "count": 2
             },
             {
                 "id": 1788,
@@ -6171,10 +7044,45 @@
                 "count": 1
             },
             {
+                "id": 2086,
+                "name": "مانیتور چندگانه",
+                "slug": "%d9%85%d8%a7%d9%86%db%8c%d8%aa%d9%88%d8%b1-%da%86%d9%86%d8%af%da%af%d8%a7%d9%86%d9%87",
+                "url": "https://djh.ir/tag/%d9%85%d8%a7%d9%86%db%8c%d8%aa%d9%88%d8%b1-%da%86%d9%86%d8%af%da%af%d8%a7%d9%86%d9%87",
+                "count": 1
+            },
+            {
+                "id": 2072,
+                "name": "مانیتورینگ شبکه",
+                "slug": "%d9%85%d8%a7%d9%86%db%8c%d8%aa%d9%88%d8%b1%db%8c%d9%86%da%af-%d8%b4%d8%a8%da%a9%d9%87",
+                "url": "https://djh.ir/tag/%d9%85%d8%a7%d9%86%db%8c%d8%aa%d9%88%d8%b1%db%8c%d9%86%da%af-%d8%b4%d8%a8%da%a9%d9%87",
+                "count": 1
+            },
+            {
+                "id": 2016,
+                "name": "محتوای مولد",
+                "slug": "%d9%85%d8%ad%d8%aa%d9%88%d8%a7%db%8c-%d9%85%d9%88%d9%84%d8%af",
+                "url": "https://djh.ir/tag/%d9%85%d8%ad%d8%aa%d9%88%d8%a7%db%8c-%d9%85%d9%88%d9%84%d8%af",
+                "count": 1
+            },
+            {
                 "id": 1924,
                 "name": "مدیریت ایمیل",
                 "slug": "%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%a7%db%8c%d9%85%db%8c%d9%84",
                 "url": "https://djh.ir/tag/%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%a7%db%8c%d9%85%db%8c%d9%84",
+                "count": 1
+            },
+            {
+                "id": 2092,
+                "name": "مدیریت پروژه",
+                "slug": "%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d9%be%d8%b1%d9%88%da%98%d9%87",
+                "url": "https://djh.ir/tag/%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d9%be%d8%b1%d9%88%da%98%d9%87",
+                "count": 1
+            },
+            {
+                "id": 2096,
+                "name": "مدیریت تغییرات",
+                "slug": "%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%aa%d8%ba%db%8c%db%8c%d8%b1%d8%a7%d8%aa",
+                "url": "https://djh.ir/tag/%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%aa%d8%ba%db%8c%db%8c%d8%b1%d8%a7%d8%aa",
                 "count": 1
             },
             {
@@ -6206,11 +7114,25 @@
                 "count": 1
             },
             {
+                "id": 2084,
+                "name": "نرم افزار ویندوز",
+                "slug": "%d9%86%d8%b1%d9%85-%d8%a7%d9%81%d8%b2%d8%a7%d8%b1-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
+                "url": "https://djh.ir/tag/%d9%86%d8%b1%d9%85-%d8%a7%d9%81%d8%b2%d8%a7%d8%b1-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
+                "count": 1
+            },
+            {
+                "id": 2036,
+                "name": "نقشه محتوایی",
+                "slug": "%d9%86%d9%82%d8%b4%d9%87-%d9%85%d8%ad%d8%aa%d9%88%d8%a7%db%8c%db%8c",
+                "url": "https://djh.ir/tag/%d9%86%d9%82%d8%b4%d9%87-%d9%85%d8%ad%d8%aa%d9%88%d8%a7%db%8c%db%8c",
+                "count": 1
+            },
+            {
                 "id": 2002,
                 "name": "هوش مصنوعی مولد",
                 "slug": "%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c-%d9%85%d9%88%d9%84%d8%af",
                 "url": "https://djh.ir/tag/%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c-%d9%85%d9%88%d9%84%d8%af",
-                "count": 2
+                "count": 3
             },
             {
                 "id": 2000,
