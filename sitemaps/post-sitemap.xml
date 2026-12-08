@@ -2,7 +2,7 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>https://djh.ir/blog</loc>
-		<lastmod>2026-11-30T11:28:17+00:00</lastmod>
+		<lastmod>2026-12-04T14:47:41+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/network-security-and-firewall-guide</loc>
@@ -2118,13 +2118,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc>https://djh.ir/linux-ubuntu-free-course</loc>
-		<lastmod>2026-11-26T10:12:14+00:00</lastmod>
-		<image:image>
-			<image:loc>https://djh.ir/wp-content/uploads/2026/11/linux-ubuntu-free-course_djhir-20261126.avif</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc>https://djh.ir/network-internet-check</loc>
 		<lastmod>2026-11-29T17:37:29+00:00</lastmod>
 		<image:image>
@@ -2171,6 +2164,20 @@
 		<lastmod>2026-11-30T09:55:30+00:00</lastmod>
 		<image:image>
 			<image:loc>https://djh.ir/wp-content/uploads/2026/11/ASTRO_BOT_DJH_1920x1080_djhir-20261130.avif</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://djh.ir/linux-ubuntu-free-course</loc>
+		<lastmod>2026-12-02T07:39:29+00:00</lastmod>
+		<image:image>
+			<image:loc>https://djh.ir/wp-content/uploads/2026/11/linux-ubuntu-free-course_djhir-20261126.avif</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://djh.ir/windows-11-second-monitor-sleep-fix</loc>
+		<lastmod>2026-12-04T14:47:41+00:00</lastmod>
+		<image:image>
+			<image:loc>https://djh.ir/wp-content/uploads/2026/12/solve-second-monitor-problem_djhir-20261204.avif</image:loc>
 		</image:image>
 	</url>
 </urlset>

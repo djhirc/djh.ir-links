@@ -2,26 +2,90 @@
     "generator": "DJH Internal Links Feed",
     "version": "2.1.0",
     "site": "https://djh.ir/",
-    "generated_at": "2026-12-02T06:53:53+00:00",
+    "generated_at": "2026-12-08T08:42:22+00:00",
     "stats": {
-        "total": 152,
-        "posts": 112,
+        "total": 153,
+        "posts": 113,
         "pages": 19,
         "categories": 12,
         "post_types": {
             "encyclopedia": 21,
             "page": 19,
-            "post": 112
+            "post": 113
         },
         "taxonomies": 4
     },
     "items": [
         {
+            "id": 3579,
+            "title": "رفع مشکل شناسایی نشدن مانیتور دوم",
+            "url": "https://djh.ir/windows-11-second-monitor-sleep-fix",
+            "type": "post",
+            "modified": "2026-12-04T14:47:41+00:00",
+            "categories": [
+                "سیستم عامل و زیر ساخت ها"
+            ],
+            "tags": [
+                "CMD",
+                "Powershell",
+                "Sleep",
+                "عیب یابی ویندوز",
+                "کارت گرافیک",
+                "مانیتور",
+                "ویندوز 11"
+            ],
+            "taxonomies": {
+                "category": [
+                    "سیستم عامل و زیر ساخت ها"
+                ],
+                "post_tag": [
+                    "CMD",
+                    "Powershell",
+                    "Sleep",
+                    "عیب یابی ویندوز",
+                    "کارت گرافیک",
+                    "مانیتور",
+                    "ویندوز 11"
+                ],
+                "post_format": []
+            }
+        },
+        {
+            "id": 3538,
+            "title": "دوره رایگان آموزش لینوکس ( اوبونتو )",
+            "url": "https://djh.ir/linux-ubuntu-free-course",
+            "type": "post",
+            "modified": "2026-12-02T07:39:29+00:00",
+            "categories": [
+                "دوره های رایگان داریوش حقیقی"
+            ],
+            "tags": [
+                "Linux",
+                "SSH",
+                "Ubuntu",
+                "آموزش",
+                "دوره رایگان"
+            ],
+            "taxonomies": {
+                "category": [
+                    "دوره های رایگان داریوش حقیقی"
+                ],
+                "post_tag": [
+                    "Linux",
+                    "SSH",
+                    "Ubuntu",
+                    "آموزش",
+                    "دوره رایگان"
+                ],
+                "post_format": []
+            }
+        },
+        {
             "id": 3572,
-            "title": "Coming Soon &#8211; در حال آماده کردن این صفحه هستم",
+            "title": "Coming Soon &#8211; در حال آماده سازی",
             "url": "https://djh.ir/coming-soon",
             "type": "post",
-            "modified": "2026-11-30T11:28:17+00:00",
+            "modified": "2026-12-02T07:39:13+00:00",
             "categories": [
                 "داریوش نوشته و پست های اختصاصی"
             ],
@@ -146,36 +210,6 @@
                     "پینگ",
                     "شبکه کامپیوتر",
                     "عیب‌یابی شبکه"
-                ],
-                "post_format": []
-            }
-        },
-        {
-            "id": 3538,
-            "title": "دوره رایگان آموزش لینوکس ( اوبونتو ) با داریوش حقیقی",
-            "url": "https://djh.ir/linux-ubuntu-free-course",
-            "type": "post",
-            "modified": "2026-11-26T10:12:14+00:00",
-            "categories": [
-                "دوره های رایگان داریوش حقیقی"
-            ],
-            "tags": [
-                "Linux",
-                "SSH",
-                "Ubuntu",
-                "آموزش",
-                "دوره رایگان"
-            ],
-            "taxonomies": {
-                "category": [
-                    "دوره های رایگان داریوش حقیقی"
-                ],
-                "post_tag": [
-                    "Linux",
-                    "SSH",
-                    "Ubuntu",
-                    "آموزش",
-                    "دوره رایگان"
                 ],
                 "post_format": []
             }
@@ -4157,7 +4191,7 @@
             "name": "سیستم عامل و زیر ساخت ها",
             "slug": "os-infrastructure",
             "url": "https://djh.ir/category/os-infrastructure",
-            "count": 25
+            "count": 26
         },
         {
             "id": 1349,
@@ -4250,7 +4284,7 @@
                 "name": "سیستم عامل و زیر ساخت ها",
                 "slug": "os-infrastructure",
                 "url": "https://djh.ir/category/os-infrastructure",
-                "count": 25
+                "count": 26
             },
             {
                 "id": 1349,
@@ -5242,7 +5276,7 @@
                 "name": "CMD",
                 "slug": "cmd",
                 "url": "https://djh.ir/tag/cmd",
-                "count": 3
+                "count": 4
             },
             {
                 "id": 529,
@@ -5886,7 +5920,7 @@
                 "name": "Powershell",
                 "slug": "powershell",
                 "url": "https://djh.ir/tag/powershell",
-                "count": 15
+                "count": 16
             },
             {
                 "id": 569,
@@ -6026,7 +6060,7 @@
                 "name": "Sleep",
                 "slug": "sleep",
                 "url": "https://djh.ir/tag/sleep",
-                "count": 1
+                "count": 2
             },
             {
                 "id": 1571,
@@ -6932,6 +6966,13 @@
                 "count": 3
             },
             {
+                "id": 2132,
+                "name": "عیب یابی ویندوز",
+                "slug": "%d8%b9%db%8c%d8%a8-%db%8c%d8%a7%d8%a8%db%8c-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
+                "url": "https://djh.ir/tag/%d8%b9%db%8c%d8%a8-%db%8c%d8%a7%d8%a8%db%8c-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
+                "count": 1
+            },
+            {
                 "id": 1828,
                 "name": "عیب‌یابی شبکه",
                 "slug": "%d8%b9%db%8c%d8%a8%db%8c%d8%a7%d8%a8%db%8c-%d8%b4%d8%a8%da%a9%d9%87",
@@ -6971,6 +7012,13 @@
                 "name": "قرارداد سئو",
                 "slug": "%d9%82%d8%b1%d8%a7%d8%b1%d8%af%d8%a7%d8%af-%d8%b3%d8%a6%d9%88",
                 "url": "https://djh.ir/tag/%d9%82%d8%b1%d8%a7%d8%b1%d8%af%d8%a7%d8%af-%d8%b3%d8%a6%d9%88",
+                "count": 1
+            },
+            {
+                "id": 2130,
+                "name": "کارت گرافیک",
+                "slug": "%da%a9%d8%a7%d8%b1%d8%aa-%da%af%d8%b1%d8%a7%d9%81%db%8c%da%a9",
+                "url": "https://djh.ir/tag/%da%a9%d8%a7%d8%b1%d8%aa-%da%af%d8%b1%d8%a7%d9%81%db%8c%da%a9",
                 "count": 1
             },
             {
@@ -7041,6 +7089,13 @@
                 "name": "لینوکس روی اندروید",
                 "slug": "%d9%84%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%b1%d9%88%db%8c-%d8%a7%d9%86%d8%af%d8%b1%d9%88%db%8c%d8%af",
                 "url": "https://djh.ir/tag/%d9%84%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%b1%d9%88%db%8c-%d8%a7%d9%86%d8%af%d8%b1%d9%88%db%8c%d8%af",
+                "count": 1
+            },
+            {
+                "id": 2128,
+                "name": "مانیتور",
+                "slug": "%d9%85%d8%a7%d9%86%db%8c%d8%aa%d9%88%d8%b1",
+                "url": "https://djh.ir/tag/%d9%85%d8%a7%d9%86%db%8c%d8%aa%d9%88%d8%b1",
                 "count": 1
             },
             {
@@ -7154,6 +7209,13 @@
                 "slug": "%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
                 "url": "https://djh.ir/tag/%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
                 "count": 4
+            },
+            {
+                "id": 2126,
+                "name": "ویندوز 11",
+                "slug": "%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2-11",
+                "url": "https://djh.ir/tag/%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2-11",
+                "count": 1
             }
         ]
     }
