@@ -2,20 +2,58 @@
     "generator": "DJH Internal Links Feed",
     "version": "2.1.0",
     "site": "https://djh.ir/",
-    "generated_at": "2026-12-08T08:42:22+00:00",
+    "generated_at": "2026-12-12T07:48:20+00:00",
     "stats": {
-        "total": 153,
-        "posts": 113,
+        "total": 154,
+        "posts": 114,
         "pages": 19,
         "categories": 12,
         "post_types": {
             "encyclopedia": 21,
             "page": 19,
-            "post": 113
+            "post": 114
         },
         "taxonomies": 4
     },
     "items": [
+        {
+            "id": 3586,
+            "title": "سوالات مصاحبه پشتیبانی هاستینگ و DevOps",
+            "url": "https://djh.ir/hosting-devops-interview-questions",
+            "type": "post",
+            "modified": "2026-12-08T12:20:16+00:00",
+            "categories": [
+                "داریوش نوشته و پست های اختصاصی",
+                "سیستم عامل و زیر ساخت ها"
+            ],
+            "tags": [
+                "DevOps",
+                "Docker",
+                "Kubernetes",
+                "Linux",
+                "SSH",
+                "شبکه",
+                "مدیریت سرور",
+                "هاستینگ"
+            ],
+            "taxonomies": {
+                "category": [
+                    "داریوش نوشته و پست های اختصاصی",
+                    "سیستم عامل و زیر ساخت ها"
+                ],
+                "post_tag": [
+                    "DevOps",
+                    "Docker",
+                    "Kubernetes",
+                    "Linux",
+                    "SSH",
+                    "شبکه",
+                    "مدیریت سرور",
+                    "هاستینگ"
+                ],
+                "post_format": []
+            }
+        },
         {
             "id": 3579,
             "title": "رفع مشکل شناسایی نشدن مانیتور دوم",
@@ -4170,7 +4208,7 @@
             "name": "داریوش نوشته و پست های اختصاصی",
             "slug": "djh",
             "url": "https://djh.ir/category/djh",
-            "count": 12
+            "count": 13
         },
         {
             "id": 1527,
@@ -4191,7 +4229,7 @@
             "name": "سیستم عامل و زیر ساخت ها",
             "slug": "os-infrastructure",
             "url": "https://djh.ir/category/os-infrastructure",
-            "count": 26
+            "count": 27
         },
         {
             "id": 1349,
@@ -4263,7 +4301,7 @@
                 "name": "داریوش نوشته و پست های اختصاصی",
                 "slug": "djh",
                 "url": "https://djh.ir/category/djh",
-                "count": 12
+                "count": 13
             },
             {
                 "id": 1527,
@@ -4284,7 +4322,7 @@
                 "name": "سیستم عامل و زیر ساخت ها",
                 "slug": "os-infrastructure",
                 "url": "https://djh.ir/category/os-infrastructure",
-                "count": 26
+                "count": 27
             },
             {
                 "id": 1349,
@@ -5367,7 +5405,7 @@
                 "name": "DevOps",
                 "slug": "devops",
                 "url": "https://djh.ir/tag/devops",
-                "count": 4
+                "count": 5
             },
             {
                 "id": 1840,
@@ -5431,6 +5469,13 @@
                 "slug": "dns",
                 "url": "https://djh.ir/tag/dns",
                 "count": 3
+            },
+            {
+                "id": 2134,
+                "name": "Docker",
+                "slug": "docker",
+                "url": "https://djh.ir/tag/docker",
+                "count": 1
             },
             {
                 "id": 785,
@@ -5692,11 +5737,18 @@
                 "count": 1
             },
             {
+                "id": 2136,
+                "name": "Kubernetes",
+                "slug": "kubernetes",
+                "url": "https://djh.ir/tag/kubernetes",
+                "count": 1
+            },
+            {
                 "id": 1796,
                 "name": "Linux",
                 "slug": "linux",
                 "url": "https://djh.ir/tag/linux",
-                "count": 2
+                "count": 3
             },
             {
                 "id": 2068,
@@ -6088,7 +6140,7 @@
                 "name": "SSH",
                 "slug": "ssh",
                 "url": "https://djh.ir/tag/ssh",
-                "count": 3
+                "count": 4
             },
             {
                 "id": 1920,
@@ -6914,7 +6966,7 @@
                 "name": "شبکه",
                 "slug": "%d8%b4%d8%a8%da%a9%d9%87",
                 "url": "https://djh.ir/tag/%d8%b4%d8%a8%da%a9%d9%87",
-                "count": 1
+                "count": 2
             },
             {
                 "id": 2108,
@@ -7145,7 +7197,7 @@
                 "name": "مدیریت سرور",
                 "slug": "%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%b3%d8%b1%d9%88%d8%b1",
                 "url": "https://djh.ir/tag/%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%b3%d8%b1%d9%88%d8%b1",
-                "count": 1
+                "count": 2
             },
             {
                 "id": 405,
@@ -7180,6 +7232,13 @@
                 "name": "نقشه محتوایی",
                 "slug": "%d9%86%d9%82%d8%b4%d9%87-%d9%85%d8%ad%d8%aa%d9%88%d8%a7%db%8c%db%8c",
                 "url": "https://djh.ir/tag/%d9%86%d9%82%d8%b4%d9%87-%d9%85%d8%ad%d8%aa%d9%88%d8%a7%db%8c%db%8c",
+                "count": 1
+            },
+            {
+                "id": 2138,
+                "name": "هاستینگ",
+                "slug": "%d9%87%d8%a7%d8%b3%d8%aa%db%8c%d9%86%da%af",
+                "url": "https://djh.ir/tag/%d9%87%d8%a7%d8%b3%d8%aa%db%8c%d9%86%da%af",
                 "count": 1
             },
             {

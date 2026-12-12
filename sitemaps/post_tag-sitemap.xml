@@ -182,7 +182,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/devops</loc>
-		<lastmod>2026-10-27T07:42:51+00:00</lastmod>
+		<lastmod>2026-12-08T12:20:16+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/dhcp</loc>
@@ -219,6 +219,10 @@
 	<url>
 		<loc>https://djh.ir/tag/dns</loc>
 		<lastmod>2026-11-29T17:37:29+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/docker</loc>
+		<lastmod>2026-12-08T12:20:16+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/driver</loc>
@@ -369,8 +373,12 @@
 		<lastmod>2026-11-03T19:42:47+00:00</lastmod>
 	</url>
 	<url>
+		<loc>https://djh.ir/tag/kubernetes</loc>
+		<lastmod>2026-12-08T12:20:16+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://djh.ir/tag/linux</loc>
-		<lastmod>2026-12-02T07:39:29+00:00</lastmod>
+		<lastmod>2026-12-08T12:20:16+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/litespeed-cache</loc>
@@ -594,7 +602,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/ssh</loc>
-		<lastmod>2026-12-02T07:39:29+00:00</lastmod>
+		<lastmod>2026-12-08T12:20:16+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/ssh-key</loc>
@@ -1066,7 +1074,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%b4%d8%a8%da%a9%d9%87</loc>
-		<lastmod>2026-09-15T17:35:37+00:00</lastmod>
+		<lastmod>2026-12-08T12:20:16+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d8%b4%d8%a8%da%a9%d9%87-%da%a9%d8%a7%d9%85%d9%be%db%8c%d9%88%d8%aa%d8%b1</loc>
@@ -1198,7 +1206,7 @@
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%b3%d8%b1%d9%88%d8%b1</loc>
-		<lastmod>2026-10-08T16:55:07+00:00</lastmod>
+		<lastmod>2026-12-08T12:20:16+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d9%81%d8%a7%db%8c%d9%84</loc>
@@ -1219,6 +1227,10 @@
 	<url>
 		<loc>https://djh.ir/tag/%d9%86%d9%82%d8%b4%d9%87-%d9%85%d8%ad%d8%aa%d9%88%d8%a7%db%8c%db%8c</loc>
 		<lastmod>2026-11-01T17:57:33+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://djh.ir/tag/%d9%87%d8%a7%d8%b3%d8%aa%db%8c%d9%86%da%af</loc>
+		<lastmod>2026-12-08T12:20:16+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/tag/%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c-%d9%85%d9%88%d9%84%d8%af</loc>
