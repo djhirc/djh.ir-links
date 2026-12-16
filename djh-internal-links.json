@@ -2,20 +2,52 @@
     "generator": "DJH Internal Links Feed",
     "version": "2.1.0",
     "site": "https://djh.ir/",
-    "generated_at": "2026-12-12T07:48:20+00:00",
+    "generated_at": "2026-12-16T07:40:27+00:00",
     "stats": {
-        "total": 154,
-        "posts": 114,
+        "total": 155,
+        "posts": 115,
         "pages": 19,
         "categories": 12,
         "post_types": {
             "encyclopedia": 21,
             "page": 19,
-            "post": 114
+            "post": 115
         },
         "taxonomies": 4
     },
     "items": [
+        {
+            "id": 3602,
+            "title": "اسکریپت دانلود منیجر رایگان ویندوز با wget",
+            "url": "https://djh.ir/wget-download-manager-windows",
+            "type": "post",
+            "modified": "2026-12-12T18:01:27+00:00",
+            "categories": [
+                "پروژه (اسکریپت) اتوماسیون و اختصاصی",
+                "نرم افزار و برنامه ها (معرفی و بررسی)"
+            ],
+            "tags": [
+                "wget",
+                "اسکریپت ویندوز",
+                "پروژه",
+                "دانلود منیجر",
+                "ویندوز"
+            ],
+            "taxonomies": {
+                "category": [
+                    "پروژه (اسکریپت) اتوماسیون و اختصاصی",
+                    "نرم افزار و برنامه ها (معرفی و بررسی)"
+                ],
+                "post_tag": [
+                    "wget",
+                    "اسکریپت ویندوز",
+                    "پروژه",
+                    "دانلود منیجر",
+                    "ویندوز"
+                ],
+                "post_format": []
+            }
+        },
         {
             "id": 3586,
             "title": "سوالات مصاحبه پشتیبانی هاستینگ و DevOps",
@@ -4194,7 +4226,7 @@
             "name": "پروژه (اسکریپت) اتوماسیون و اختصاصی",
             "slug": "scripts",
             "url": "https://djh.ir/category/scripts",
-            "count": 14
+            "count": 15
         },
         {
             "id": 1623,
@@ -4243,7 +4275,7 @@
             "name": "نرم افزار و برنامه ها (معرفی و بررسی)",
             "slug": "software",
             "url": "https://djh.ir/category/software",
-            "count": 33
+            "count": 34
         },
         {
             "id": 1998,
@@ -4287,7 +4319,7 @@
                 "name": "پروژه (اسکریپت) اتوماسیون و اختصاصی",
                 "slug": "scripts",
                 "url": "https://djh.ir/category/scripts",
-                "count": 14
+                "count": 15
             },
             {
                 "id": 1623,
@@ -4336,7 +4368,7 @@
                 "name": "نرم افزار و برنامه ها (معرفی و بررسی)",
                 "slug": "software",
                 "url": "https://djh.ir/category/software",
-                "count": 33
+                "count": 34
             },
             {
                 "id": 1998,
@@ -6311,6 +6343,13 @@
                 "count": 1
             },
             {
+                "id": 2140,
+                "name": "wget",
+                "slug": "wget",
+                "url": "https://djh.ir/tag/wget",
+                "count": 1
+            },
+            {
                 "id": 1567,
                 "name": "Whisper",
                 "slug": "whisper",
@@ -6518,7 +6557,7 @@
                 "name": "اسکریپت ویندوز",
                 "slug": "%d8%a7%d8%b3%da%a9%d8%b1%db%8c%d9%be%d8%aa-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
                 "url": "https://djh.ir/tag/%d8%a7%d8%b3%da%a9%d8%b1%db%8c%d9%be%d8%aa-%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
-                "count": 1
+                "count": 2
             },
             {
                 "id": 1884,
@@ -6686,7 +6725,7 @@
                 "name": "پروژه",
                 "slug": "%d9%be%d8%b1%d9%88%da%98%d9%87",
                 "url": "https://djh.ir/tag/%d9%be%d8%b1%d9%88%da%98%d9%87",
-                "count": 2
+                "count": 3
             },
             {
                 "id": 1702,
@@ -6840,6 +6879,13 @@
                 "name": "دانلود",
                 "slug": "%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af",
                 "url": "https://djh.ir/tag/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af",
+                "count": 1
+            },
+            {
+                "id": 2142,
+                "name": "دانلود منیجر",
+                "slug": "%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d9%85%d9%86%db%8c%d8%ac%d8%b1",
+                "url": "https://djh.ir/tag/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d9%85%d9%86%db%8c%d8%ac%d8%b1",
                 "count": 1
             },
             {
@@ -7267,7 +7313,7 @@
                 "name": "ویندوز",
                 "slug": "%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
                 "url": "https://djh.ir/tag/%d9%88%db%8c%d9%86%d8%af%d9%88%d8%b2",
-                "count": 4
+                "count": 5
             },
             {
                 "id": 2126,
