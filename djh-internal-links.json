@@ -2,20 +2,54 @@
     "generator": "DJH Internal Links Feed",
     "version": "2.1.0",
     "site": "https://djh.ir/",
-    "generated_at": "2026-12-16T07:40:27+00:00",
+    "generated_at": "2026-12-19T11:29:01+00:00",
     "stats": {
-        "total": 155,
-        "posts": 115,
+        "total": 156,
+        "posts": 116,
         "pages": 19,
         "categories": 12,
         "post_types": {
             "encyclopedia": 21,
             "page": 19,
-            "post": 115
+            "post": 116
         },
         "taxonomies": 4
     },
     "items": [
+        {
+            "id": 3611,
+            "title": "آموزش wget در ویندوز، لینوکس و اندروید",
+            "url": "https://djh.ir/wget-full-guide",
+            "type": "post",
+            "modified": "2026-12-16T08:55:23+00:00",
+            "categories": [
+                "سیستم عامل و زیر ساخت ها",
+                "نرم افزار و برنامه ها (معرفی و بررسی)"
+            ],
+            "tags": [
+                "Bash",
+                "Linux",
+                "Powershell",
+                "Termux",
+                "wget",
+                "Windows"
+            ],
+            "taxonomies": {
+                "category": [
+                    "سیستم عامل و زیر ساخت ها",
+                    "نرم افزار و برنامه ها (معرفی و بررسی)"
+                ],
+                "post_tag": [
+                    "Bash",
+                    "Linux",
+                    "Powershell",
+                    "Termux",
+                    "wget",
+                    "Windows"
+                ],
+                "post_format": []
+            }
+        },
         {
             "id": 3602,
             "title": "اسکریپت دانلود منیجر رایگان ویندوز با wget",
@@ -4261,7 +4295,7 @@
             "name": "سیستم عامل و زیر ساخت ها",
             "slug": "os-infrastructure",
             "url": "https://djh.ir/category/os-infrastructure",
-            "count": 27
+            "count": 28
         },
         {
             "id": 1349,
@@ -4275,7 +4309,7 @@
             "name": "نرم افزار و برنامه ها (معرفی و بررسی)",
             "slug": "software",
             "url": "https://djh.ir/category/software",
-            "count": 34
+            "count": 35
         },
         {
             "id": 1998,
@@ -4354,7 +4388,7 @@
                 "name": "سیستم عامل و زیر ساخت ها",
                 "slug": "os-infrastructure",
                 "url": "https://djh.ir/category/os-infrastructure",
-                "count": 27
+                "count": 28
             },
             {
                 "id": 1349,
@@ -4368,7 +4402,7 @@
                 "name": "نرم افزار و برنامه ها (معرفی و بررسی)",
                 "slug": "software",
                 "url": "https://djh.ir/category/software",
-                "count": 34
+                "count": 35
             },
             {
                 "id": 1998,
@@ -5269,7 +5303,7 @@
                 "name": "Bash",
                 "slug": "bash",
                 "url": "https://djh.ir/tag/bash",
-                "count": 2
+                "count": 3
             },
             {
                 "id": 425,
@@ -5780,7 +5814,7 @@
                 "name": "Linux",
                 "slug": "linux",
                 "url": "https://djh.ir/tag/linux",
-                "count": 3
+                "count": 4
             },
             {
                 "id": 2068,
@@ -6004,7 +6038,7 @@
                 "name": "Powershell",
                 "slug": "powershell",
                 "url": "https://djh.ir/tag/powershell",
-                "count": 16
+                "count": 17
             },
             {
                 "id": 569,
@@ -6221,7 +6255,7 @@
                 "name": "Termux",
                 "slug": "termux",
                 "url": "https://djh.ir/tag/termux",
-                "count": 1
+                "count": 2
             },
             {
                 "id": 1792,
@@ -6347,7 +6381,7 @@
                 "name": "wget",
                 "slug": "wget",
                 "url": "https://djh.ir/tag/wget",
-                "count": 1
+                "count": 2
             },
             {
                 "id": 1567,
@@ -6368,7 +6402,7 @@
                 "name": "Windows",
                 "slug": "windows",
                 "url": "https://djh.ir/tag/windows",
-                "count": 11
+                "count": 12
             },
             {
                 "id": 1912,

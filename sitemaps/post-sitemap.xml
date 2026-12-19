@@ -2,7 +2,7 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>https://djh.ir/blog</loc>
-		<lastmod>2026-12-12T18:01:27+00:00</lastmod>
+		<lastmod>2026-12-16T08:55:23+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://djh.ir/network-security-and-firewall-guide</loc>
@@ -2198,6 +2198,16 @@
 		</image:image>
 		<image:image>
 			<image:loc>https://djh.ir/wp-content/uploads/2026/12/wget-download-manager-1_djhir-20261212.avif</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://djh.ir/wget-full-guide</loc>
+		<lastmod>2026-12-16T08:55:23+00:00</lastmod>
+		<image:image>
+			<image:loc>https://djh.ir/wp-content/uploads/2026/12/wget_djhir-20261216.avif</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://djh.ir/wp-content/uploads/2026/12/wget-vs-curl_djhir-20261216.avif</image:loc>
 		</image:image>
 	</url>
 </urlset>
